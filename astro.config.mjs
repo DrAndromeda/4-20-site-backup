@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 
 export default defineConfig({
-  site: 'https://4-20.com.ua',
+  site: 'https://4-20.in.th',
   trailingSlash: 'always',
   build: { format: 'directory' },
   i18n: {
