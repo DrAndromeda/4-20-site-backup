@@ -106,6 +106,58 @@ Create a professional, factual, science-based informational portal about cannabi
 
 ---
 
+## 3.5 🎨 Visual Content — Images, Lists, Infographics, Genetics
+
+Every page MUST include rich visual content. No plain text pages.
+
+### Requirements:
+
+**Images (картинки):**
+- [ ] **Hero image** (800×533px minimum) — thematic photo matching the page topic
+- [ ] **Content images** — 2-5 per page showing products, equipment, or processes
+- [ ] **Original archive photos** — restored from Wayback Machine (409 total)
+- [ ] **Consistent style** — all images either product shots or infographics
+
+**Lists (списки):**
+- [ ] **Bullet lists** for product features, pros/cons, step-by-step
+- [ ] **Numbered lists** for instructions, growth stages, usage guides
+- [ ] **Table-style comparison lists** (see below)
+- [ ] **Checklist items** with `<input type="checkbox">` for interactive guides
+
+**Infographics (инфографики):**
+- [ ] **Growth cycle infographic** — seed → sprout → veg → flower → harvest timeline
+- [ ] **Nutrient schedule** — visual feeding chart (N-P-K ratios, pH ranges)
+- [ ] **Light setup comparison** — HPS vs LED vs CFL in infographic format
+- [ ] **Equipment sizing guide** — tent size vs light wattage vs plant count
+
+**Diagrams (схемы):**
+- [ ] **Setup diagrams** — grow tent layout, ventilation flow, hydroponic system
+- [ ] **Electrical diagrams** — ballast wiring, timer setup, exhaust configuration
+- [ ] **Water flow diagrams** — drip system, autopot, hydroponic circulation
+- [ ] **Morphology diagrams** — plant anatomy (node, internode, calyx, trichome)
+
+**Comparison charts (сравнение):**
+- [ ] **Product comparison tables** — side-by-side specs, prices, ratings
+- [ ] **Strain comparison** — THC/CBD%, yield, flowering time, height
+- [ ] **Before/after visuals** — growth results with/without specific products
+- [ ] **Price comparison** — original vs competitor pricing in table format
+
+**Genetics diagrams (схемы генетики):**
+- [ ] **Strain lineage tree** — parent strains → hybrid → offspring
+- [ ] **Autoflowering × Feminized diagram** — visual cross-breeding chart
+- [ ] **Genotype/phenotype comparison** — visual dominant vs recessive traits
+- [ ] **CBD vs THC chemotype chart** — cannabinoid profile visualization
+- [ ] **Sativa/Indica/Ruderalis spectrum** — visual ancestry mapping
+
+### Implementation
+- All visuals in **responsive SVG/HTML** where possible (diagrams, charts)
+- Infographics as **high-res images** (1200px wide, properly compressed)
+- Genetics diagrams as **interactive SVGs** or clear static charts
+- Comparison tables as **HTML tables** with responsive design
+- Every visual MUST have `alt` text and schema markup where applicable
+- Optimize for **mobile** — stack/scroll, not side-by-side on small screens
+
+
 ## 4. 🔍 SEO & Technical Optimization
 
 - [ ] **Title** (≤70 chars) per page per language
