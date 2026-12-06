@@ -1,10 +1,10 @@
-# 4-20.com.ua — Complete Redesign & Expansion
+# 4-20.in.th — Complete Redesign & Expansion
 
 > **Repository:** https://github.com/DrAndromeda/4-20-site-backup
-> **Live site:** https://4-20.com.ua
+> **Live site:** https://4-20.in.th
 > **GitHub Pages:** https://drandromeda.github.io/4-20-site-backup/
-> **Original Web Archive:** https://web.archive.org/web/20211204074843/https://4-20.com.ua/
-> **Local workspace:** `~/.openclaw/workspace/4-20.com.ua/`
+> **Original Web Archive:** https://web.archive.org/web/20211204074843/https://4-20.in.th/
+> **Local workspace:** `~/.openclaw/workspace/4-20.in.th/`
 > **Backup:** `~/Downloads/4-20-site-backup_20260907_1733.zip`
 
 ---
@@ -295,9 +295,9 @@ Analyze current search engine results to identify high-potential queries and cre
 
 - **Repository:** https://github.com/DrAndromeda/4-20-site-backup
 - **GitHub Pages:** https://drandromeda.github.io/4-20-site-backup/
-- **Live domain:** https://4-20.com.ua
-- **Original Web Archive:** https://web.archive.org/web/20211204074843/https://4-20.com.ua/
+- **Live domain:** https://4-20.in.th
+- **Original Web Archive:** https://web.archive.org/web/20211204074843/https://4-20.in.th/
 - **Issue #3 (full ТЗ):** https://github.com/DrAndromeda/4-20-site-backup/issues/3
 - **Obsidian:** `~/Documents/Obsidian/kim-business/10 - Проекты/💻 Сайты/4-20 Site.md`
 - **Backup:** `~/Downloads/4-20-site-backup_20260907_1733.zip`
-- **Local:** `~/.openclaw/workspace/4-20.com.ua/`
+- **Local:** `~/.openclaw/workspace/4-20.in.th/`
