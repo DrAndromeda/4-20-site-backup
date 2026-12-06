@@ -250,6 +250,47 @@ Create a professional, factual, science-based informational portal about cannabi
 
 ---
 
+
+## 11. 🔍 Keyword Research & SERP Analysis
+
+### Objective
+Analyze current search engine results to identify high-potential queries and create dedicated landing pages.
+
+### Tasks
+- [ ] **Analyze top SERP competitors** for cannabis-related queries in all 5 languages (RU, UK, EN, ES, HE)
+- [ ] **Identify content gaps** — what are competitors ranking for that we don't have?
+- [ ] **Find trending/long-tail queries** with search volume potential
+- [ ] **Create landing pages** for identified keywords:
+  - Each page optimized for a specific query intent
+  - Featured Snippet targeting (position 0)
+  - FAQ schema for voice search
+  - "People also ask" optimization
+- [ ] **Analyze search intent** (informational, commercial, transactional) per query
+- [ ] **Monitor rankings** and iterate
+
+### Types of Landing Pages to Consider
+- "Что такое [термин]" / "What is [term]" — definition pages
+- "[Термин] vs [термин]" — comparison pages
+- "Как [действие]" / "How to [action]" — guide pages
+- "Лучшие [категория]" / "Best [category]" — review/roundup pages
+- "[Симптом/условие] и каннабис" — condition-specific pages
+- Законодательство по странам — country-specific legal pages
+- Гайды для начинающих — beginner guides
+
+### SEO Data Sources
+- Google Search Console (if connected)
+- Ahrefs / Semrush / SimilarWeb
+- Google Trends
+- "People also ask" boxes
+- Related searches at bottom of SERP
+- AnswerThePublic
+
+### Target Metrics
+- [ ] 50+ landing pages in wave 1
+- [ ] Each page targets 1 primary + 3-5 secondary keywords
+- [ ] Featured Snippet targeting on 80%+ of pages
+- [ ] Minimum 1000 words per landing page
+
 ## 📎 Reference Links
 
 - **Repository:** https://github.com/DrAndromeda/4-20-site-backup
