@@ -8,6 +8,7 @@ import ChemicalDiagram from '../../components/ChemicalDiagram.astro';
 import PotencyCalculator from '../../components/PotencyCalculator.astro';
 import StageTimeline from '../../components/StageTimeline.astro';
 import PlantAnatomy from '../../components/PlantAnatomy.astro';
+import DonateWallets from '../../components/DonateWallets.astro';
 import { LOCALES, type Lang } from '../../i18n/ui';
 
 export async function getStaticPaths() {
@@ -37,4 +38,4 @@ const text = [entry.body ?? '', entry.data.answer, ...entry.data.faq.flatMap((f)
 const words = text.replace(/^import .*$/gm, '').replace(/<[^>]+>/g, ' ').replace(/[#*_>`|\[\]()-]/g, ' ').split(/\s+/).filter(Boolean).length;
 const readMin = Math.max(1, Math.round(words / 200));
 ---
-<Article lang={lang} path={path} data={entry.data} langs={langs} readMin={readMin} headings={headings.filter((h) => h.depth === 2)}><Content components={{ ComparisonTable, TerpeneGrid, GrowCalendar, ChemicalDiagram, PotencyCalculator, StageTimeline, PlantAnatomy }} /></Article>
+<Article lang={lang} path={path} data={entry.data} langs={langs} readMin={readMin} headings={headings.filter((h) => h.depth === 2)}><Content components={{ ComparisonTable, TerpeneGrid, GrowCalendar, ChemicalDiagram, PotencyCalculator, StageTimeline, PlantAnatomy, DonateWallets }} /></Article>
