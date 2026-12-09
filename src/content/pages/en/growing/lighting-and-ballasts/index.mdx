@@ -1,0 +1,105 @@
+---
+title: "Grow lighting electrics: ballasts, reflectors, LED drivers, safety"
+description: "Neutral guide to the electrical side of grow lighting: why discharge lamps need ballasts, magnetic vs digital types, reflectors, LED drivers, watts and heat."
+answer: "HPS and metal halide lamps are gas-discharge lamps, and a ballast is required to start the arc and then limit its current, which would otherwise rise until the lamp is destroyed. Magnetic ballasts are heavy, simple and robust, while digital ones are lighter and quieter and often dimmable. LED fixtures use a driver instead. Electrical watts measure power drawn, not plant light, and almost all of it ends up as heat."
+kind: spoke
+medical: false
+updated: 2026-12-08
+faq:
+  - q: "Why does an HPS or metal halide lamp need a ballast?"
+    a: "A discharge lamp conducts through an electric arc, and once the arc is lit its resistance falls, so current would keep climbing until the lamp or wiring fails. The ballast supplies the high starting voltage, then limits and stabilises the current. A lamp must be paired with a ballast rated for its wattage and type."
+  - q: "What is the difference between magnetic and digital ballasts?"
+    a: "A magnetic ballast is a heavy iron-core coil with a capacitor and an ignitor, and it is simple, durable and sometimes audible as a hum. A digital ballast uses electronics at high frequency, so it is lighter, usually quieter and often dimmable, but it can cause radio interference and is more sensitive to heat and moisture."
+  - q: "Does a higher wattage mean more light for plants?"
+    a: "Not directly. Wattage is the electrical power a fixture draws. What reaches the plants depends on efficacy, meaning micromoles of photosynthetically active photons per joule, and on how well the reflector or optics direct them. Two fixtures with the same wattage can deliver clearly different light, so PPFD at canopy height is the more useful figure."
+  - q: "Where does all the electricity go?"
+    a: "By energy conservation, nearly all electrical power drawn by lighting ends up as heat in the room, because the small share leaving as light is also absorbed and turned into heat by leaves and walls. One watt equals about 3.4 BTU per hour. Heat load is therefore planned together with ventilation, whatever the lamp type."
+  - q: "Can I wire grow lighting myself?"
+    a: "Fixed wiring, new circuits and connections inside ballast or driver housings should be done by a qualified electrician. Ballasts and ignitors involve mains voltage and, in some designs, brief high-voltage pulses, and mistakes cause shocks and fires. Using certified, correctly rated, earthed equipment and protective devices is the baseline."
+related: ["growing", "growing/indoor-equipment", "growing/hydroponics", "growing/grow-tents", "growing/ventilation-and-filtration", "law"]
+sources:
+  - title: "Cannabis (Marijuana) — research topics"
+    url: "https://nida.nih.gov/research-topics/cannabis-marijuana"
+    publisher: "NIDA, U.S. National Institutes of Health"
+  - title: "Cannabis — European Drug Report topic page"
+    url: "https://www.euda.europa.eu/topics/cannabis_en"
+    publisher: "European Union Drugs Agency (EUDA)"
+  - title: "Cannabis indoor cultivation lighting — PubMed search"
+    url: "https://pubmed.ncbi.nlm.nih.gov/?term=cannabis+indoor+cultivation+lighting"
+    publisher: "PubMed, NCBI"
+---
+**Legal note.** Cultivating cannabis is illegal or restricted in many countries, and rules differ between regions and change over time. This page describes general electrical and engineering principles for educational purposes only. It is not a cultivation guide and not legal advice; check your national or local law first. See the [law overview](/en/law/).
+
+The [indoor environment page](/en/growing/indoor-equipment/) explains what light measurements mean and compares lamp families. This page goes one level down, into the electrical hardware between the wall socket and the lamp: ballasts, reflectors, LED drivers, and the safety questions they raise. Nothing here names or recommends products; the aim is to explain principles and trade-offs.
+
+## Why discharge lamps need a ballast
+
+A ballast is required because a gas-discharge lamp behaves unlike a household filament bulb: once its arc is struck, the more current flows, the lower the lamp's resistance becomes.
+
+High-pressure sodium (HPS) and metal halide (MH) lamps both produce light from an electric arc inside a sealed tube. Connected straight to the mains, the current would rise without limit until something burns out. The ballast does two jobs:
+
+- **Starting.** The arc needs a high-voltage pulse to ionise the gas. In HPS systems this comes from an ignitor, a separate component or one built into the ballast, which produces brief pulses of several kilovolts.
+- **Running.** After ignition the ballast holds the current at the value the lamp was designed for, so the arc stays stable.
+
+Lamp and ballast are a matched pair. Lamp power ratings such as 400, 600 or 1000 W are common, and each needs a ballast of the same rating and the same type (sodium or metal halide). Mismatched pairs run at the wrong current, shorten lamp life or overheat the ballast. A hot discharge lamp also usually cannot restart at once after power is cut; it has to cool first, which is why short power interruptions leave the room dark for several minutes.
+
+## Magnetic and digital ballasts
+
+The two ballast families do the same job with different parts, and each has trade-offs.
+
+<ComparisonTable
+  caption="General characteristics of ballast types for HPS and metal halide lamps"
+  columns={['Feature', 'Magnetic', 'Digital (electronic)']}
+  rows={[
+    ['Construction', 'Iron-core coil (choke), capacitor and ignitor', 'Electronic circuit switching at high frequency'],
+    ['Weight', 'Heavy', 'Much lighter'],
+    ['Noise', 'Can hum audibly', 'Usually quiet'],
+    ['Heat from the ballast itself', 'Noticeable', 'Often lower, but sensitive to its own heat'],
+    ['Dimming', 'Generally not available', 'Often offered'],
+    ['Radio interference', 'Low', 'Can interfere with nearby radio equipment'],
+    ['Tolerance of damp and dust', 'Robust', 'Needs protection from moisture and overheating'],
+    ['Lamp compatibility', 'Matched to one lamp type and power', 'Some units accept several lamp types'],
+  ]}
+/>
+
+A magnetic ballast is simple and tolerant, which is why many remain in service for years. A digital ballast gives a more efficient, lighter package and finer control, but its electronics are less forgiving of heat, damp and power surges. Whichever type is used, the ballast is a heat source and should be mounted where air can circulate, not enclosed in a tight cabinet. Many installers place it outside the humid growing space, away from water and splashes, and connect it with correctly rated cable.
+
+## Reflectors and hoods
+
+A reflector redirects light that would otherwise leave the lamp sideways or upwards toward the plants below, so it often matters as much as the lamp itself.
+
+Light from a bare lamp spreads in all directions. A reflector, also called a hood, collects the sideways and upward share and sends it down. Shape and surface both matter:
+
+- **Shape.** Wide, shallow designs spread light evenly over a larger area, while narrow, deep ones concentrate it. Uneven spread creates a bright centre and dim edges.
+- **Surface.** Matte or diffused finishes spread light more evenly, while mirror-like finishes can produce hot spots. Dirt and dust reduce reflection, so cleaning helps.
+- **Room walls.** Reflective, light-coloured walls or panels return stray light to the canopy, and this is part of why enclosed spaces such as [grow tents](/en/growing/grow-tents/) use reflective linings.
+
+**Air-cooled housings** are sealed hoods with a glass front and ducting connections. A fan pulls room or outside air across the lamp and out through a duct, so most of the lamp's heat leaves the space instead of warming it. This lets the lamp sit closer to the plants and reduces the load on the room's cooling. The cost is extra ducting and a fan, a small light loss at the glass, and the need to match fan capacity to the housing; see [ventilation and filtration](/en/growing/ventilation-and-filtration/).
+
+## LED drivers
+
+An LED fixture does not need a ballast, but it does need a driver, which converts mains alternating current into the controlled direct current that diodes require.
+
+LED output depends on the current through the diodes, so the driver is usually a constant-current power supply. It may be built into the fixture or sit in a separate box. Drivers are not perfectly efficient, so some energy is lost as heat inside the driver as well as in the diodes, and heat sinks or fans carry it away. Points that differ between designs include dimming control, how well the driver tolerates power surges and humidity, and its power factor, a measure of how efficiently it uses the supply current. A fixture is only as long-lived as its driver, and the driver is often the part that fails first.
+
+## Watts, light output and heat
+
+Wattage describes what a fixture draws from the wall, not how much light plants receive. The useful comparison uses efficacy in micromoles of photosynthetically active photons per joule, and PPFD measured at canopy height, both explained in the [indoor environment page](/en/growing/indoor-equipment/).
+
+Two fixtures at the same wattage can deliver different amounts of plant-usable light because of lamp efficiency, ballast or driver losses, reflector design and spectrum. Heat is a separate consideration. By conservation of energy, essentially all the electricity a lighting system draws ends up as heat in the room, including the portion that first leaves as light and is then absorbed by leaves, walls and floor. One watt equals about 3.4 BTU per hour, so a 600 W system adds roughly 2000 BTU per hour. Lower-heat designs mainly shift where heat is produced and how easily it can be ducted away. The room's cooling and [water systems such as hydroponics](/en/growing/hydroponics/) must then be sized for that load.
+
+## Wiring and electrical safety
+
+Mains electricity near water, humid air and heat is the main hazard of an indoor lighting setup, and the safe default is to have a qualified electrician do fixed wiring.
+
+- **Qualified electrician.** New circuits, changes to fixed wiring and any work inside ballast or driver housings belong to a licensed professional. Do not open a ballast, which contains capacitors that can hold a charge after unplugging.
+- **Circuit capacity.** Current equals power divided by voltage, so 1000 W at 230 V is about 4.3 A and at 120 V about 8.3 A. Several lamps, fans and heaters on one circuit can overload it, and a continuous load should sit comfortably below the circuit rating.
+- **Protective devices.** Residual current devices (called ground-fault circuit interrupters in some countries) cut power in case of leakage to earth. They complement, not replace, correct earthing and fuses or breakers.
+- **Cables, plugs and timers.** Extension leads and cheap timers are common causes of overheating. Use components rated for the load, keep connections off the floor and out of splash range, and let cables hang in a loop below sockets so water cannot run into them.
+- **Equipment condition.** Cracked lamp envelopes, scorched plugs and damaged insulation should be replaced, not tolerated. A damaged metal halide outer jacket can let through harmful ultraviolet light.
+
+## Risks and who should be careful
+
+Electrical shock, fire, burns and mercury are the specific hazards of grow lighting, and anyone without electrical training should leave installation work to a professional.
+
+Lamps and hoods can reach temperatures high enough to ignite paper, fabric and plastic, and to burn skin. HPS, MH and fluorescent lamps contain small amounts of mercury, so a broken lamp calls for ventilation of the room and careful cleaning, and used lamps are generally treated as hazardous waste under local rules. Bright, UV-containing light can irritate eyes and skin on prolonged exposure, so avoid staring at bare lamps. Children, pets and people with limited electrical experience should be kept away from live equipment, and enclosed rooms should have smoke detection. Cultivation may be a criminal offence where you live, and a lawful setup still requires compliance with local electrical codes.

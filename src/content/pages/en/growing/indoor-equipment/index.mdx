@@ -1,0 +1,90 @@
+---
+title: "Indoor growing environment: light, air, climate and nutrients"
+description: "Neutral technical guide to an indoor plant environment: HPS, LED and CFL light, PPFD and spectrum, ventilation, carbon filters, temperature, humidity, pH."
+answer: "An indoor environment for cannabis rests on four controlled variables: light, air, climate and root-zone chemistry. Light is best described by PPFD in micromoles per square metre per second, not lumens. Fresh air exchange removes heat and moisture, and activated carbon filters adsorb odour. Typical targets are 20–28 °C, falling humidity from seedling to flower, and a root-zone pH of 6.0–7.0 in soil."
+kind: spoke
+medical: false
+updated: 2026-12-08
+faq:
+  - q: "What is PPFD and why is it used instead of lumens?"
+    a: "PPFD is the number of photosynthetically active photons (400–700 nm) landing on one square metre each second, in micromoles. Lumens weight light by human eye sensitivity, which peaks in green-yellow, so they misjudge how useful a lamp is to a plant. PPFD measures what plants actually use."
+  - q: "What is the difference between HPS, LED and CFL lights?"
+    a: "HPS lamps are high-output sodium discharge lamps with an orange-red spectrum and a lot of radiant heat. LEDs are electronic, produce less heat per unit of light and have tunable spectra. CFLs are low-power fluorescent lamps that run cool but give low intensity, so they suit small or early-stage plants."
+  - q: "How does a carbon filter work?"
+    a: "Activated carbon has a huge internal surface area, and odour molecules in air passing through it stick to that surface by adsorption. The filter works best with enough contact time, moderate humidity and an adequately sized fan. Once the carbon is saturated it stops working and needs replacing."
+  - q: "Why does root-zone pH matter?"
+    a: "Nutrient availability depends on pH. Horticultural references commonly give about 6.0 to 7.0 for soil and 5.5 to 6.5 for hydroponic or soilless media. Outside those windows some minerals become hard for roots to absorb even when they are present, which causes deficiency symptoms."
+related: ["growing", "growing/lifecycle", "growing/seeds-and-germination", "law", "about"]
+sources:
+  - title: "Cannabis (Marijuana) — research topics"
+    url: "https://nida.nih.gov/research-topics/cannabis-marijuana"
+    publisher: "NIDA, U.S. National Institutes of Health"
+  - title: "Cannabis — European Drug Report topic page"
+    url: "https://www.euda.europa.eu/topics/cannabis_en"
+    publisher: "European Union Drugs Agency (EUDA)"
+  - title: "Cannabis sativa indoor cultivation lighting — PubMed search"
+    url: "https://pubmed.ncbi.nlm.nih.gov/?term=cannabis+sativa+indoor+cultivation+light"
+    publisher: "PubMed, NCBI"
+---
+**Legal note.** Cultivating cannabis is illegal or restricted in many countries, and rules differ between regions and change over time. This page describes general horticultural and engineering principles for educational purposes only. It is not a cultivation guide and not legal advice; check your national or local law first. See the [law overview](/en/law/).
+
+An enclosed growing space replaces the sun, wind and soil of the outdoors with equipment, so every variable has to be measured and balanced. The four that matter most are light, air movement, temperature with humidity, and the chemistry of water and nutrients. For the plant's own stages see the [lifecycle page](/en/growing/lifecycle/) and the [growing overview](/en/growing/).
+
+## Light: what the measurements mean
+
+Plants respond to photons in the 400–700 nm band called photosynthetically active radiation (PAR), so the useful measurement is the number of those photons, not how bright a lamp looks to a person.
+
+- **Lumens** measure light weighted to the sensitivity of the human eye, which peaks near 555 nm (green-yellow). A lamp can look bright and still be a poor match for plant needs, and the reverse is also true.
+- **PPFD** (photosynthetic photon flux density) is the number of PAR photons reaching one square metre of canopy per second, expressed in µmol/m²/s. It is measured at the canopy with a quantum sensor and falls as the lamp moves away.
+- **Daily light integral (DLI)** is the total over a day: PPFD multiplied by seconds of light, divided by one million. For example, 600 µmol/m²/s for 12 hours is about 26 mol/m² per day.
+- **Efficacy** is how many micromoles of PAR a fixture emits per joule of electricity (µmol/J). It tells you how much of the power bill becomes plant-usable light instead of heat.
+- **Spectrum** is the distribution of wavelengths. Blue light (about 400–500 nm) is associated with compact growth, and red light (about 600–700 nm) is strongly absorbed and drives much of photosynthesis. Broad white spectra with both are common. Colour temperature in kelvin describes how light looks to people, not how plants use it.
+
+Light intensity from a lamp drops quickly with distance, so hanging height matters as much as wattage. Seedlings generally receive much lower intensity than flowering plants, and too much light can bleach or scorch leaves.
+
+## Light types compared
+
+<ComparisonTable
+  caption="General characteristics of common grow light types"
+  columns={['Type', 'How it works', 'Spectrum', 'Heat output', 'Typical use']}
+  rows={[
+    ['HPS (high-pressure sodium)', 'Electric arc through sodium vapour; needs a ballast', 'Orange-red heavy, little blue', 'High radiant heat', 'Whole-cycle lighting, flowering'],
+    ['Metal halide', 'Arc through metal salts; needs a ballast', 'Whiter, more blue', 'High radiant heat', 'Vegetative growth'],
+    ['LED', 'Semiconductor diodes with an electronic driver', 'Tunable, from broad white to narrow bands', 'Lower heat per unit of light, but heat sinks and fans still needed', 'Whole-cycle lighting'],
+    ['CFL (compact fluorescent)', 'Low-pressure mercury discharge with phosphor coating', 'Cool or warm white, low intensity', 'Low', 'Seedlings, clones, very small spaces'],
+  ]}
+/>
+
+HPS lamps have long been the reference technology and deliver high intensity, but they run hot and their output declines with age. LED fixtures commonly reach higher efficacy than HPS, last for tens of thousands of hours and allow spectrum control, though quality varies a lot between products and a fixture's rated wattage says little without a PPFD figure. CFLs are cheap and cool but cannot deliver the intensity needed for dense flowers over a large area. Any mains-powered lighting in a damp room also carries electrical and fire risk, so correct wiring, protective devices and keeping water away from sockets are basic safety requirements.
+
+## Ventilation and carbon filtration
+
+Fresh air supplies carbon dioxide and removes heat and moisture, so ventilation is what keeps the space stable.
+
+Outdoor air contains roughly 400 ppm of CO₂, and plants in a sealed room can draw it down. An exhaust fan pulls air out through ducting while passive or ducted inlets let replacement air in. Extracting slightly more than enters keeps the room at slightly lower pressure, which also helps keep smells from leaking through gaps. Fan capacity is rated in cubic metres per hour or CFM, and it falls when ducts are long, bent or fitted with filters, so a fan is normally chosen with a margin above the room volume.
+
+Small circulation fans inside the space keep air moving across leaves. This reduces pockets of humid air around the canopy, strengthens stems and lowers the risk of mould.
+
+An activated carbon filter treats the outgoing air. Carbon has an enormous internal surface, and volatile odour molecules, including terpenes, are held on it by adsorption. Performance depends on enough contact time with the carbon bed, so the filter must match the airflow of its fan. Very humid air and dust reduce its life, and once the carbon is saturated it must be replaced. Carbon filtration reduces odour but does not make anything invisible or legal.
+
+## Temperature and humidity
+
+Air temperature and relative humidity work together, and warm air holds more water than cool air. Typical ranges from existing horticultural references are:
+
+- Seedlings: about 22–26 °C and 65–75 percent humidity.
+- Vegetative growth: about 22–28 °C, with humidity gradually lowered from about 70 to 50 percent.
+- Flowering: about 20–26 °C early, lower later, with humidity around 40–50 percent.
+
+High humidity in dense flowers promotes grey mould (Botrytis) and powdery mildew, while very dry air stresses leaves. Heat from lamps raises the temperature, so a night or lights-off drop of a few degrees is normal. Some growers use vapour pressure deficit (VPD), the gap between the water vapour the air holds and the maximum it could hold, as a single number that combines temperature and humidity. Thermometer and hygrometer placement at canopy height gives far more useful readings than a wall sensor.
+
+## Nutrients and pH
+
+Plants need mineral nutrients in solution, and pH decides how much of them roots can take up.
+
+The three primary macronutrients are nitrogen (N), phosphorus (P) and potassium (K), usually printed as an N-P-K ratio on fertiliser labels. Calcium, magnesium and sulphur are secondary nutrients, and iron, zinc, manganese, copper, boron and molybdenum are needed in small amounts. In general, nitrogen demand is high in vegetative growth, and phosphorus and potassium take a larger share during flowering. Both deficiency and excess cause visible symptoms such as yellowing, spotting or burnt leaf tips, and over-feeding is a common mistake.
+
+Dissolved nutrient strength is measured as electrical conductivity (EC) or as ppm derived from it, and acidity as pH. Horticultural references commonly give a root-zone pH of about 6.0–7.0 for soil and about 5.5–6.5 for hydroponic or soilless media. Meters need regular calibration, and water source, temperature and media all affect the readings. Draining a small amount of solution from the pots and testing it is a standard check on what the roots actually experience.
+
+## Risks and who should be careful
+
+Indoor cultivation involves mains electricity near water, hot lamps, fans and sometimes carbon dioxide or chemical products, so fire and electrical hazards are real. Damp rooms also encourage mould, and breathing airborne spores can be harmful, especially for people with asthma or weakened immunity. Legal exposure varies widely, and in many places growing at home is a criminal offence regardless of how well the equipment is set up.

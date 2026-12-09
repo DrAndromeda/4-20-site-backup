@@ -1,0 +1,104 @@
+---
+title: "Humedad, temperatura y VPD en un espacio de cultivo cerrado"
+description: "Guía neutral sobre el clima: rangos de temperatura y humedad por etapa, qué es el déficit de presión de vapor (VPD), riesgo de moho, día y noche, y sensores."
+answer: "La temperatura y la humedad relativa del aire están ligadas, porque el aire cálido admite más vapor de agua que el frío. El déficit de presión de vapor (VPD) es la diferencia entre la humedad que contiene el aire y la que podría contener saturado; une ambos datos en una medida de cuánta agua extrae el aire de las hojas. La humedad alta favorece el moho y el oídio, por eso el objetivo baja a medida que avanza la floración."
+kind: spoke
+medical: false
+updated: 2026-12-08
+faq:
+  - q: "¿Qué es el déficit de presión de vapor en palabras sencillas?"
+    a: "El VPD es la brecha entre el vapor de agua que el aire tiene ahora y el que podría tener saturado a la misma temperatura. Una brecha grande indica aire seco que saca agua de las hojas con rapidez; una pequeña indica aire cercano a la saturación, donde las hojas pierden agua despacio y las superficies pueden seguir húmedas."
+  - q: "¿Por qué importa más la humedad al final de la floración?"
+    a: "Las flores densas retienen aire húmedo en su interior y ahí se desarrolla el moho gris (Botrytis). Como el daño cuesta verlo hasta que ya se ha extendido, los rangos de referencia reducen la humedad objetivo conforme avanza la floración. También influyen la circulación de aire y la separación entre plantas, porque el aire estancado mantiene la humedad alrededor de las flores."
+  - q: "¿Por qué sube la humedad cuando se apagan las luces?"
+    a: "El aire cálido admite más vapor que el frío. Cuando la temperatura baja por la noche, la misma cantidad de agua en el aire da una humedad relativa mayor, y las plantas pueden liberar humedad de otra manera. Sin ventilación adicional, la sala puede acercarse a la saturación y formarse condensación en las superficies frías."
+  - q: "¿Dónde conviene colocar el higrómetro?"
+    a: "A la altura del dosel, dentro de la corriente de aire y lejos de lámparas, paredes, rejillas y humidificadores, porque esos puntos marcan algo distinto de lo que viven las plantas. Usar varios sensores revela diferencias entre arriba, abajo y las esquinas. Los sensores baratos pueden desviarse, así que resulta útil compararlos entre sí."
+  - q: "¿Basta con fiarse solo de la humedad relativa?"
+    a: "Es un buen punto de partida, pero el mismo porcentaje significa cosas distintas a temperaturas distintas. Con igual humedad relativa, el aire más cálido tiene un déficit mayor y seca más rápido las hojas. Por eso algunos cultivadores leen el VPD, que combina temperatura y humedad, en lugar de mirar solo la humedad."
+related: ["growing", "growing/ventilation-and-filtration", "growing/indoor-equipment", "growing/grow-tents", "growing/pest-and-disease-management", "growing/lifecycle", "growing/light-cycles-and-photoperiod", "growing/harvest-and-curing"]
+sources:
+  - title: "Cannabis (Marijuana) — research topics"
+    url: "https://nida.nih.gov/research-topics/cannabis-marijuana"
+    publisher: "NIDA, U.S. National Institutes of Health"
+  - title: "Cannabis — European Drug Report topic page"
+    url: "https://www.euda.europa.eu/topics/cannabis_en"
+    publisher: "European Union Drugs Agency (EUDA)"
+  - title: "Vapour pressure deficit plant transpiration — PubMed search"
+    url: "https://pubmed.ncbi.nlm.nih.gov/?term=vapor+pressure+deficit+plant+transpiration"
+    publisher: "PubMed, NCBI"
+---
+**Nota legal.** Cultivar cannabis es ilegal o está restringido en muchos países, y las normas cambian incluso entre regiones de un mismo país. Esta página describe principios generales de física y horticultura con fines educativos; no es una guía de cultivo ni asesoramiento jurídico. Consulte primero la legislación vigente: [resumen jurídico](/es/law/).
+
+La temperatura y la humedad parecen dos datos independientes, pero funcionan como un único sistema. El aire cálido retiene mucho más vapor de agua que el frío, de modo que un simple cambio de temperatura modifica la humedad relativa, y entre ambas determinan a qué ritmo pierde agua una planta y qué probabilidad hay de que aparezca moho. Esta página explica los rangos habituales por etapa, qué es el déficit de presión de vapor, por qué la humedad pesa tanto en las flores densas y cómo medirla con criterio. El intercambio de aire que regula estos valores se trata en [ventilación y filtración](/es/growing/ventilation-and-filtration/), y los equipos en [entorno de cultivo en interior](/es/growing/indoor-equipment/).
+
+## Rangos por etapa
+
+Los rangos de la tabla son los que se usan en el resto del sitio; son valores de referencia hortícolas típicos, no normas, y varían según la fuente, la variedad y la instalación.
+
+<ComparisonTable
+  caption="Temperatura del aire y humedad relativa típicas por etapa"
+  columns={['Etapa', 'Temperatura del aire', 'Humedad relativa']}
+  rows={[
+    ['Germinación', '22–25 °C', '70–90% (sustrato húmedo)'],
+    ['Plántula', '22–26 °C', '65–75%'],
+    ['Vegetativa', '22–28 °C', '50–70%'],
+    ['Floración temprana', '20–26 °C', '45–55%'],
+    ['Floración tardía', '18–24 °C', '40–50%'],
+  ]}
+/>
+
+La pauta es sencilla: las plantas jóvenes, con raíces pequeñas, pierden agua con facilidad y se benefician del aire húmedo, mientras que las plantas grandes con flores densas están más seguras en aire más seco. Las etapas se describen en el [ciclo de vida de la planta](/es/growing/lifecycle/), y la tabla general figura en la [visión general del cultivo](/es/growing/).
+
+## Por qué no se pueden leer por separado
+
+La humedad relativa es la cantidad de vapor de agua del aire expresada como porcentaje del máximo que cabría a esa temperatura, así que el mismo contenido de agua da porcentajes distintos según el calor.
+
+El aire cálido contiene más vapor que el frío. Si una sala se enfría mientras la cantidad de agua en el aire no cambia, la humedad relativa sube. Si el aire se enfría lo suficiente, llega a la saturación y el agua se condensa en la superficie más fría; ese umbral se conoce como punto de rocío. Por eso la humedad aparece primero en paredes frías, paneles de la carpa, conductos y superficies de las hojas, y por eso las grandes oscilaciones de temperatura figuran entre las causas de problemas en la [guía de plagas y enfermedades](/es/growing/pest-and-disease-management/).
+
+## Qué es el déficit de presión de vapor
+
+El VPD es la diferencia entre la humedad que contiene el aire y la que podría contener saturado, y describe con qué fuerza el aire extrae agua de una hoja.
+
+El aire a una temperatura dada tiene una presión de vapor de saturación, el máximo de vapor que puede transportar. La presión de vapor real es menor salvo que el aire esté saturado. La diferencia entre ambas es el déficit, que suele expresarse en kilopascales. Un déficit grande indica aire seco que saca agua de las hojas con rapidez; uno pequeño indica aire cercano a la saturación, donde las hojas pierden agua despacio y las superficies pueden permanecer húmedas.
+
+Como combina temperatura y humedad, el VPD explica algo que la humedad relativa no puede: un 50% de humedad relativa en una sala fría y un 50% en una sala cálida no equivalen para la planta. En aire más cálido el déficit es mayor y la transpiración, más intensa. Además, la temperatura de la hoja difiere de la del aire y depende de la fuente de luz y de la corriente de aire, por lo que muchos cultivadores toman las tablas de VPD como una guía aproximada.
+
+De forma cualitativa, un VPD muy bajo supone transpiración lenta, superficies húmedas y mayor riesgo de enfermedades, mientras que un VPD muy alto puede hacer que las plantas cierren los poros y frenen el crecimiento para ahorrar agua, y que las hojas se sequen o se curven en los bordes. Los valores objetivo preferidos difieren entre fuentes y las cifras publicadas para cannabis proceden sobre todo de la práctica de los cultivadores, no de ensayos controlados, por lo que esta página no fija un objetivo concreto. Con los rangos por etapa basta a la mayoría de lectores; el VPD es un refinamiento.
+
+## Moho y oídio con humedad alta
+
+La humedad alta con aire quieto es la condición principal detrás de los dos problemas fúngicos que más dañan las flores.
+
+- **Oídio** (mildiu polvoriento): forma una capa blanca pulverulenta sobre las hojas. Se asocia con humedad alta, poco movimiento de aire y follaje apretado.
+- **Moho gris (Botrytis, podredumbre del cogollo):** suele empezar dentro de las flores densas, donde la humedad es mayor, y se reconoce por un crecimiento velloso gris o marrón y un tejido blando. Normalmente se vincula con humedad alta y noches frescas.
+
+Ambos se describen en la página de [manejo de plagas y enfermedades](/es/growing/pest-and-disease-management/). El material con moho no es recuperable de forma fiable, y las esporas son un problema respiratorio. La prevención depende de mantener la humedad en rango, de la circulación de aire a través del dosel, de la separación entre plantas y de evitar la condensación. El secado tras la cosecha sigue la misma lógica, como se explica en [cosecha y curado](/es/growing/harvest-and-curing/).
+
+## Diferencias entre el día y la noche
+
+La humedad y la temperatura oscilan entre el encendido y el apagado de las luces, y el periodo nocturno suele ser cuando empiezan los problemas.
+
+Las lámparas aportan calor, así que es normal que al apagarlas la temperatura baje unos grados. Al enfriarse la sala, la humedad relativa sube aunque no entre agua adicional en el aire, y las plantas siguen liberando humedad. Si además la ventilación se ralentiza o se detiene por la noche, el aire puede acercarse a la saturación, y entonces aumentan la condensación y el riesgo de moho. Por eso muchos cultivadores mantienen un mínimo de circulación de aire durante el periodo de oscuridad, algo que un controlador de humedad puede hacer de forma automática. La estructura del periodo oscuro se explica en [ciclos de luz y fotoperiodo](/es/growing/light-cycles-and-photoperiod/).
+
+## Medir con un higrómetro
+
+Un higrómetro mide la humedad relativa y suele combinarse con un termómetro; su precisión es una limitación real.
+
+Los sensores electrónicos baratos pueden errar varios puntos porcentuales y desviarse con el tiempo. Una comprobación sencilla consiste en comparar varios sensores en el mismo lugar: si no coinciden, al menos uno falla. Un método de calibración muy conocido usa un recipiente cerrado con una solución saturada de sal de mesa, que mantiene el aire en torno a un 75% de humedad relativa a temperatura ambiente, de modo que el sensor se puede contrastar con ese valor. Muchos aparatos registran también los valores mínimo y máximo, que muestran los extremos nocturnos que una lectura aislada no capta.
+
+## Dónde colocar el sensor
+
+La ubicación decide si las cifras describen a las plantas o solo al sensor.
+
+- **Altura.** Colóquelo a la altura del dosel, donde las plantas perciben el aire. Un sensor alto en la pared marca la capa caliente cercana a la lámpara.
+- **Lejos de fuentes.** Manténgalo alejado de lámparas, drivers, rejillas, salidas de humidificadores y de la corriente de extracción.
+- **En la corriente de aire.** Un sensor en un rincón muerto mide aire estancado, que puede diferir del resto de la sala.
+- **Más de uno.** Dos o tres posiciones revelan gradientes entre arriba y abajo o entre esquinas.
+- **Protegido.** Mantenga la electrónica fuera del rocío directo y de la condensación.
+
+Los controladores que accionan ventiladores según un sensor solo son tan exactos como su posición, como se señala en [ventilación y filtración](/es/growing/ventilation-and-filtration/). El diseño del recinto también cambia el comportamiento del aire; véanse las [carpas de cultivo](/es/growing/grow-tents/).
+
+## Riesgos y quién debe tener cuidado
+
+El aire húmedo favorece el moho, y las esporas en suspensión pueden desencadenar asma y reacciones alérgicas, con mayor riesgo en personas con enfermedad pulmonar o inmunidad debilitada. Los humidificadores y deshumidificadores son aparatos conectados a la red que funcionan cerca del agua: use circuitos protegidos y mantenga cables y enchufes lejos de la condensación. Los humidificadores requieren limpieza periódica, porque el agua estancada puede alojar bacterias y moho. El aire muy seco o muy caliente estresa a las plantas, y el calor también es un problema de seguridad para quienes trabajan en salas pequeñas y cerradas. En muchos lugares el cultivo doméstico es un delito con independencia de lo bien controlado que esté el clima, así que conviene comprobar primero la exposición legal.

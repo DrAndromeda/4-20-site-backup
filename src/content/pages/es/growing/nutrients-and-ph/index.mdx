@@ -1,0 +1,88 @@
+---
+title: "Nutrientes, pH y EC en plantas: principios, medidores y problemas"
+description: "Visión educativa de la nutrición vegetal: N-P-K y micronutrientes, enfoque mineral u orgánico, rangos de pH, EC y TDS, dureza del agua, bloqueo y medidores."
+answer: "El cannabis necesita nitrógeno, fósforo y potasio en grandes cantidades, además de calcio, magnesio, azufre y oligoelementos. El nitrógeno domina el crecimiento vegetativo y el fósforo y el potasio pesan más en la floración. El pH de la zona radicular decide qué minerales se pueden absorber y la EC indica las sales disueltas. La mayoría de los problemas viene de un pH incorrecto, exceso de sales o medidores mal calibrados, no de un nutriente aislado."
+kind: spoke
+medical: false
+updated: 2026-12-08
+faq:
+  - q: "¿Cuál es la diferencia entre EC y TDS?"
+    a: "La EC es la conductividad eléctrica de una solución, una medición directa que suele darse en mS/cm. El TDS es una estimación calculada de sólidos disueltos en ppm, obtenida de la EC con un factor de conversión. Como los medidores usan factores distintos, por ejemplo escalas de 0,5 o 0,7, una misma solución puede dar TDS diferentes; la EC es la cifra menos ambigua."
+  - q: "¿Qué rangos de pH se citan para tierra y para cultivo sin suelo?"
+    a: "Las referencias de horticultura suelen citar aproximadamente 6,0 a 7,0 para tierra y de 5,5 a 6,5 para sustratos inertes e hidroponía. Son orientaciones, no objetivos exactos, porque dependen del sustrato, el agua y la mezcla nutritiva. Lo importante es mantener la zona radicular dentro del intervalo en que los minerales siguen disponibles."
+  - q: "¿Qué es el bloqueo de nutrientes?"
+    a: "Es una situación en la que los nutrientes están en la zona radicular pero la planta no puede absorberlos, normalmente por un pH fuera de rango o por acumulación de sales. Aparecen síntomas de carencia aunque se abone con regularidad. El primer paso habitual es medir el pH y la EC del drenaje y lavar el sustrato con agua simple de pH ajustado."
+  - q: "¿Cómo se guarda un medidor de pH?"
+    a: "La mayoría de los electrodos de vidrio se conservan húmedos en una solución de almacenamiento específica, normalmente de cloruro de potasio, y no en agua destilada ni en seco. Siga las instrucciones del fabricante, enjuague con agua limpia entre usos y recalibre con soluciones tampón frescas, porque los electrodos se desgastan y se desvían con el tiempo."
+  - q: "¿El agua dura es un problema para las plantas?"
+    a: "El agua dura aporta calcio y magnesio, lo que puede ser útil, pero suele tener también alta alcalinidad, que sube el pH y dificulta corregirlo. El agua muy blanda o de ósmosis inversa casi no tiene minerales ni capacidad tampón, así que puede ser necesario añadir calcio y magnesio. Analizar el agua de origen indica en qué caso se está."
+related: ["growing", "growing/lifecycle", "growing/hydroponics", "growing/indoor-equipment", "growing/substrates", "growing/irrigation-systems", "growing/pest-and-disease-management", "law"]
+sources:
+  - title: "Cannabis (Marijuana) — research topics"
+    url: "https://nida.nih.gov/research-topics/cannabis-marijuana"
+    publisher: "NIDA, U.S. National Institutes of Health"
+  - title: "Cannabis nutrient deficiency fertilizer — PubMed search"
+    url: "https://pubmed.ncbi.nlm.nih.gov/?term=cannabis+sativa+nutrient+deficiency+fertilizer"
+    publisher: "PubMed, NCBI"
+  - title: "Cannabis — European Drug Report topic page"
+    url: "https://www.euda.europa.eu/topics/cannabis_en"
+    publisher: "European Union Drugs Agency (EUDA)"
+---
+**Nota legal.** Cultivar cannabis es ilegal o está restringido en muchos países, y las normas cambian. Esta página describe fisiología vegetal y horticultura solo con fines educativos; no es una guía de cultivo ni asesoramiento jurídico. Consulte primero la ley vigente. Véase el [resumen legal](/es/law/).
+
+Una planta construye sus tejidos con luz, dióxido de carbono y agua, pero además necesita una docena de elementos minerales que absorbe por las raíces. Cuánto hay disponible depende del método de abonado, del agua y, sobre todo, del pH de la zona radicular. Aquí se explican los principios; para los sistemas de aporte véase [hidroponía](/es/growing/hydroponics/) y [sistemas de riego](/es/growing/irrigation-systems/), y para los medios de cultivo, [sustratos](/es/growing/substrates/).
+
+## Los nutrientes principales y su función
+
+Las plantas necesitan tres macronutrientes en gran cantidad, tres secundarios en cantidad moderada y trazas de varios micronutrientes. Los macronutrientes son nitrógeno (N), fósforo (P) y potasio (K). El nitrógeno forma parte de proteínas y clorofila, el fósforo de las moléculas de energía y del ADN, y el potasio regula el movimiento del agua y la actividad enzimática. Entre los secundarios, el calcio (Ca) refuerza las paredes celulares, el magnesio (Mg) es el átomo central de la clorofila y el azufre (S) integra algunos aminoácidos. Los micronutrientes incluyen hierro, manganeso, zinc, cobre, boro y molibdeno: se requieren en cantidades mínimas, pero son indispensables.
+
+Una regla útil es la movilidad. Nitrógeno, fósforo, potasio y magnesio se desplazan dentro de la planta, por lo que su carencia suele verse primero en las hojas viejas, las inferiores. El calcio y el hierro se mueven poco y su falta suele aparecer en el crecimiento nuevo. Esto ayuda a distinguir carencias, aunque muchos síntomas se parecen y los problemas de pH pueden imitarlos.
+
+<ComparisonTable
+  caption="Funciones generales y primeras señales típicas de carencia"
+  columns={['Nutriente', 'Función principal', 'Dónde suele verse la carencia']}
+  rows={[
+    ['Nitrógeno (N)', 'Proteínas, clorofila, crecimiento foliar', 'Hojas viejas pálidas o amarillas'],
+    ['Fósforo (P)', 'Transferencia de energía, raíces, floración', 'Hojas viejas oscuras o violáceas, crecimiento lento'],
+    ['Potasio (K)', 'Balance hídrico, enzimas', 'Bordes de hojas viejas amarillos o marrones'],
+    ['Calcio (Ca)', 'Paredes celulares', 'Brotes nuevos deformados, manchas'],
+    ['Magnesio (Mg)', 'Centro de la clorofila', 'Amarilleo entre nervios en hojas viejas'],
+    ['Hierro (Fe)', 'Formación de clorofila', 'Hojas nuevas pálidas entre nervios'],
+  ]}
+/>
+
+## Etapas vegetativa y de floración en términos generales
+
+La demanda de nitrógeno es máxima durante el crecimiento vegetativo, cuando la planta forma hojas y tallos. Al empezar la floración suele desplazarse el énfasis hacia relativamente más fósforo y potasio y menos nitrógeno. Las proporciones exactas varían según variedad, sustrato y sistema, y conviene tomarlas de una fuente hortícola fiable y no de una tabla universal única. Las etapas se describen en la página del [ciclo de vida](/es/growing/lifecycle/).
+
+## Enfoque mineral y enfoque orgánico
+
+El abonado mineral usa sales disueltas que las raíces absorben de inmediato. Permite un control preciso y una corrección rápida, pero facilita el exceso de abono y la acumulación de sales, y el medio tiene poca capacidad tampón. El enfoque orgánico se basa en compost, harinas y otros materiales naturales que los microorganismos del suelo deben descomponer antes de que las plantas absorban los nutrientes. La liberación es más lenta y depende de la temperatura, la humedad y la vida microbiana, de modo que las correcciones tardan más, pero el medio perdona más. Los métodos no son intercambiables: los sistemas sin suelo suelen exigir soluciones minerales, mientras que el «suelo vivo» depende de la biología y se riega sobre todo con agua simple. Combinarlos es posible, pero las sales pueden dañar la vida del suelo.
+
+## El pH y su importancia
+
+El pH mide la acidez en una escala logarítmica, de modo que una unidad equivale a un cambio de diez veces. Las raíces absorben mejor cada mineral a distintos valores de pH. Las referencias de horticultura suelen citar aproximadamente 6,0 a 7,0 para tierra y de 5,5 a 6,5 para sustratos inertes e hidroponía. Son orientaciones; el valor óptimo depende del medio y de la mezcla nutritiva. Fuera de ese intervalo algunos nutrientes se vuelven menos disponibles aunque estén presentes, lo que conduce al bloqueo.
+
+## EC y TDS
+
+La EC, conductividad eléctrica, mide cuán bien conduce la corriente una solución y por tanto refleja las sales disueltas totales. Suele expresarse en mS/cm. El TDS, sólidos disueltos totales, es una estimación en ppm calculada a partir de la EC multiplicando por un factor; los medidores usan factores distintos, con frecuencia una escala de 0,5 o de 0,7. Por eso la EC resulta más comparable. La conductividad también aumenta con la temperatura, aproximadamente un 2 por ciento por grado Celsius, y muchos medidores lo compensan automáticamente. Plántulas y esquejes toleran solo una EC baja y las plantas establecidas más, pero los valores objetivo varían con la variedad, el medio y la mezcla nutritiva.
+
+## El agua: dura y blanda
+
+El agua de origen forma parte del programa de nutrición. El agua dura contiene calcio y magnesio y suele tener alta alcalinidad, es decir, resiste los cambios de pH y tiende a subirlo. El agua blanda tiene pocos minerales y poca capacidad tampón, así que su pH cambia rápido con pequeñas adiciones. El agua de ósmosis inversa está casi libre de minerales: da control total, pero puede obligar a aportar calcio y magnesio. Las compañías de aguas publican datos de dureza, y medir la EC del agua sin tratar muestra cuánto aporta ya. Parte del agua del grifo contiene cloro, que se disipa al reposar, o cloramina, que no lo hace.
+
+## Bloqueo y exceso de abono
+
+El bloqueo de nutrientes significa que están presentes pero no se absorben, por lo general por un pH fuera de rango o por sales acumuladas. Señales típicas de exceso: puntas de hojas quemadas, hojas muy oscuras, hojas curvadas hacia abajo y crecimiento lento; síntomas de carencia en una planta bien abonada también apuntan a bloqueo. Los pasos habituales son medir el pH y la EC del drenaje, lavar el sustrato con agua simple de pH ajustado y reducir la concentración. Muchas señales coinciden con calor, estrés lumínico, errores de riego y plagas, así que un solo síntoma rara vez demuestra la causa. Para problemas parecidos véase el [manejo de plagas y enfermedades](/es/growing/pest-and-disease-management/).
+
+## Uso de medidores de pH y EC
+
+Un medidor vale lo que vale su calibración. El medidor de pH se calibra normalmente con dos o tres soluciones tampón, con frecuencia de pH 4,01, 7,00 y 10,01, usando tampón fresco a la temperatura indicada. Se enjuaga el electrodo con agua limpia entre soluciones y el tampón usado no se devuelve al frasco. Los electrodos de vidrio envejecen y se desvían, por lo que hay que recalibrar con regularidad y sustituir el electrodo cuando la respuesta sea lenta. Se guarda húmedo en la solución de almacenamiento del fabricante, nunca seco ni en agua destilada. Los medidores de EC se calibran con una solución patrón, con frecuencia de 1413 microsiemens por cm, y la sonda se mantiene libre de depósitos. Conviene medir a temperaturas parecidas cada vez; además, el pH de una mezcla puede desviarse, así que se mide tras mezclar y de nuevo más tarde.
+
+## Almacenamiento de abonos y soluciones
+
+Los concentrados se guardan cerrados, etiquetados, en un lugar fresco, sin luz solar directa y fuera del alcance de niños y mascotas. No se deben mezclar concentrados distintos en un mismo recipiente, porque algunos componentes, como el calcio con fosfatos o sulfatos, forman precipitados insolubles. Las soluciones preparadas pueden desarrollar algas y bacterias, sobre todo si están templadas o iluminadas, por lo que es mejor prepararlas frescas o mantenerlas tapadas y a oscuras. La etiqueta indica la vida útil y las condiciones de conservación.
+
+## Riesgos y quién debe tener cuidado
+
+Los nutrientes concentrados y los ácidos y bases para ajustar el pH son sustancias químicas. Use guantes y protección ocular, añada el ácido al agua y no al revés, y nunca mezcle productos de limpieza, porque algunas combinaciones liberan gas tóxico. Mantenga el equipo eléctrico alejado de depósitos y derrames y use dispositivos de protección, como interruptores diferenciales. Las soluciones preparadas no deben ponerse en recipientes de comida o bebida, y el drenaje con fertilizante no debe verterse en cauces. Para aspectos eléctricos y de incendio véase el [equipo para interior](/es/growing/indoor-equipment/). La legalidad del cultivo varía, así que consulte la ley local antes de cualquier paso práctico.

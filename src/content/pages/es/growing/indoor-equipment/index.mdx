@@ -1,0 +1,90 @@
+---
+title: "Cultivo en interior: luz, aire, clima y nutrientes"
+description: "Guía técnica neutral sobre el entorno de interior para plantas: luces HPS, LED y CFL, PPFD y espectro, ventilación, filtros de carbón, clima, nutrientes y pH."
+answer: "El entorno de interior depende de cuatro variables controladas: luz, aire, clima y química de la raíz. La luz se describe mejor con el PPFD, en micromoles por metro cuadrado y segundo, y no con lúmenes. La ventilación retira calor y humedad, y los filtros de carbón activo adsorben el olor. Valores habituales: 20–28 °C, humedad decreciente de plántula a floración y pH de 6,0–7,0 en tierra."
+kind: spoke
+medical: false
+updated: 2026-12-08
+faq:
+  - q: "¿Qué es el PPFD y por qué se usa en lugar de los lúmenes?"
+    a: "El PPFD es el número de fotones fotosintéticamente activos (400–700 nm) que llegan a un metro cuadrado cada segundo, en micromoles. Los lúmenes se ponderan según la sensibilidad del ojo humano, máxima en el verde-amarillo, y por eso valoran mal la utilidad de una lámpara para una planta. El PPFD mide lo que la planta aprovecha."
+  - q: "¿En qué se diferencian las luces HPS, LED y CFL?"
+    a: "Las HPS son lámparas de descarga de sodio de alta potencia, con espectro naranja-rojizo y mucho calor radiante. Los LED son electrónicos, generan menos calor por unidad de luz y admiten espectros ajustables. Las CFL son fluorescentes de baja potencia: frías pero de poca intensidad, adecuadas para plantas pequeñas o jóvenes."
+  - q: "¿Cómo funciona un filtro de carbón?"
+    a: "El carbón activado tiene una superficie interna enorme y las moléculas de olor del aire que lo atraviesa quedan retenidas en ella por adsorción. Funciona mejor con suficiente tiempo de contacto, humedad moderada y un extractor del tamaño adecuado. Cuando el carbón se satura deja de funcionar y hay que cambiarlo."
+  - q: "¿Por qué importa el pH de la zona radicular?"
+    a: "La disponibilidad de nutrientes depende del pH. Las referencias de horticultura suelen indicar entre 6,0 y 7,0 para tierra y entre 5,5 y 6,5 para hidroponía o sustratos inertes. Fuera de esos márgenes algunos minerales resultan difíciles de absorber aunque estén presentes, y aparecen síntomas de carencia."
+related: ["growing", "growing/lifecycle", "growing/seeds-and-germination", "law", "about"]
+sources:
+  - title: "Cannabis (Marijuana) — research topics"
+    url: "https://nida.nih.gov/research-topics/cannabis-marijuana"
+    publisher: "NIDA, U.S. National Institutes of Health"
+  - title: "Cannabis — European Drug Report topic page"
+    url: "https://www.euda.europa.eu/topics/cannabis_en"
+    publisher: "European Union Drugs Agency (EUDA)"
+  - title: "Cannabis sativa indoor cultivation lighting — PubMed search"
+    url: "https://pubmed.ncbi.nlm.nih.gov/?term=cannabis+sativa+indoor+cultivation+light"
+    publisher: "PubMed, NCBI"
+---
+**Nota legal.** El cultivo de cannabis es ilegal o está restringido en muchos países, y las normas varían entre regiones y cambian con el tiempo. Esta página describe principios generales de horticultura e ingeniería con fines educativos. No es una guía de cultivo ni asesoramiento jurídico: consulte primero la ley de su país o localidad. Véase el [panorama legal](/es/law/).
+
+Un espacio cerrado sustituye el sol, el viento y el suelo por equipos, de modo que cada variable debe medirse y equilibrarse. Las cuatro más importantes son la luz, la circulación del aire, la temperatura junto con la humedad y la química del agua y los nutrientes. Sobre las etapas de la propia planta, consulte la página del [ciclo de vida](/es/growing/lifecycle/) y la [visión general del cultivo](/es/growing/).
+
+## Luz: qué significan las medidas
+
+Las plantas responden a los fotones de la banda de 400–700 nm, llamada radiación fotosintéticamente activa (PAR), así que lo útil es contar esos fotones y no el brillo que una lámpara tiene para una persona.
+
+- **Lúmenes**: miden la luz ponderada según la sensibilidad del ojo humano, con máximo cerca de 555 nm (verde-amarillo). Una lámpara puede parecer muy brillante y ser poco adecuada para la planta, o al revés.
+- **PPFD** (densidad de flujo de fotones fotosintéticos): fotones PAR que llegan a un metro cuadrado de dosel por segundo, en µmol/m²/s. Se mide en la copa con un sensor cuántico y disminuye al alejar la lámpara.
+- **Integral de luz diaria (DLI)**: el total en un día, es decir, el PPFD multiplicado por los segundos de luz y dividido entre un millón. Por ejemplo, 600 µmol/m²/s durante 12 horas equivalen a unos 26 mol/m² al día.
+- **Eficacia**: cuántos micromoles de PAR emite una luminaria por julio de electricidad (µmol/J). Indica qué parte de la energía se convierte en luz útil y no en calor.
+- **Espectro**: distribución de longitudes de onda. La luz azul (aprox. 400–500 nm) se asocia con crecimiento compacto y la roja (aprox. 600–700 nm) se absorbe con intensidad e impulsa gran parte de la fotosíntesis. Son habituales los espectros blancos amplios con ambas. La temperatura de color en kelvin describe cómo ve la luz una persona, no cómo la usa la planta.
+
+La intensidad cae con rapidez al aumentar la distancia, de modo que la altura de la lámpara pesa tanto como su potencia. Las plántulas reciben en general mucha menos intensidad que las plantas en floración, y un exceso de luz puede decolorar o quemar las hojas.
+
+## Comparación de tipos de luz
+
+<ComparisonTable
+  caption="Características generales de los tipos de luz más comunes"
+  columns={['Tipo', 'Funcionamiento', 'Espectro', 'Calor emitido', 'Uso habitual']}
+  rows={[
+    ['HPS (sodio de alta presión)', 'Arco eléctrico en vapor de sodio; requiere balasto', 'Predominio naranja-rojo, poco azul', 'Alto calor radiante', 'Todo el ciclo, floración'],
+    ['Halogenuros metálicos', 'Arco en sales metálicas; requiere balasto', 'Más blanco, más azul', 'Alto calor radiante', 'Crecimiento vegetativo'],
+    ['LED', 'Diodos semiconductores con driver electrónico', 'Ajustable, de blanco amplio a bandas estrechas', 'Menos calor por unidad de luz, pero necesita disipadores y ventiladores', 'Todo el ciclo'],
+    ['CFL (fluorescente compacta)', 'Descarga en vapor de mercurio de baja presión con fósforo', 'Blanco frío o cálido, baja intensidad', 'Bajo', 'Plántulas, esquejes, espacios muy pequeños'],
+  ]}
+/>
+
+Las HPS han sido durante mucho tiempo la tecnología de referencia y dan alta intensidad, pero se calientan mucho y su rendimiento baja con la edad. Los LED suelen alcanzar mayor eficacia que las HPS, duran decenas de miles de horas y permiten controlar el espectro, aunque la calidad varía mucho entre productos y la potencia nominal dice poco si no se indica el PPFD. Las CFL son baratas y frías, pero no dan la intensidad que exigen las flores densas en una superficie grande. Cualquier iluminación conectada a la red en un lugar húmedo implica riesgo eléctrico y de incendio, por lo que una instalación correcta, las protecciones diferenciales y mantener el agua lejos de los enchufes son requisitos básicos de seguridad.
+
+## Ventilación y filtración con carbón
+
+El aire fresco aporta dióxido de carbono y retira calor y humedad, por lo que la ventilación es lo que mantiene estable el espacio.
+
+El aire exterior contiene cerca de 400 ppm de CO₂, y las plantas en una habitación cerrada pueden reducirlo. Un extractor saca el aire por un conducto mientras entradas pasivas o canalizadas dejan pasar el aire de reposición. Extraer algo más de lo que entra mantiene una ligera depresión, que además ayuda a que los olores no se escapen por las rendijas. La capacidad del ventilador se expresa en metros cúbicos por hora y baja con conductos largos, con curvas o con filtros, por eso se elige con margen sobre el volumen de la sala.
+
+Pequeños ventiladores de circulación dentro del espacio mantienen el aire en movimiento sobre las hojas. Así se reducen las bolsas de aire húmedo en el dosel, se fortalecen los tallos y baja el riesgo de moho.
+
+Un filtro de carbón activado trata el aire de salida. El carbón tiene una superficie interna enorme y las moléculas volátiles de olor, entre ellas los terpenos, quedan retenidas por adsorción. El rendimiento depende del tiempo de contacto con el lecho de carbón, de modo que el filtro debe corresponder al caudal de su extractor. El aire muy húmedo y el polvo acortan su vida y, saturado el carbón, hay que sustituirlo. El filtro reduce el olor, pero no vuelve nada invisible ni legal.
+
+## Temperatura y humedad
+
+La temperatura del aire y la humedad relativa actúan juntas, y el aire cálido retiene más agua que el frío. Rangos habituales según las referencias hortícolas:
+
+- Plántulas: aprox. 22–26 °C y 65–75 por ciento de humedad.
+- Crecimiento vegetativo: aprox. 22–28 °C, con humedad que baja poco a poco del 70 al 50 por ciento.
+- Floración: aprox. 20–26 °C al principio y menos después, con humedad en torno al 40–50 por ciento.
+
+La humedad alta en flores densas favorece el moho gris (Botrytis) y el oídio, y el aire muy seco estresa las hojas. El calor de las lámparas sube la temperatura, por lo que es normal un descenso de unos grados durante el periodo de oscuridad. Algunas personas usan el déficit de presión de vapor (VPD), la diferencia entre el vapor de agua que contiene el aire y el máximo que podría contener, como una cifra que combina temperatura y humedad. Colocar termómetro e higrómetro a la altura del dosel da lecturas mucho más útiles que un sensor en la pared.
+
+## Nutrientes y pH
+
+Las plantas necesitan minerales disueltos, y el pH decide cuánto pueden absorber las raíces.
+
+Los tres macronutrientes primarios son nitrógeno (N), fósforo (P) y potasio (K), que figuran en las etiquetas de los fertilizantes como proporción N-P-K. Calcio, magnesio y azufre son secundarios, y hierro, zinc, manganeso, cobre, boro y molibdeno se necesitan en cantidades pequeñas. En general, la demanda de nitrógeno es alta en la fase vegetativa y el fósforo y el potasio ganan peso durante la floración. Tanto la carencia como el exceso producen síntomas visibles, como amarilleo, manchas o puntas quemadas, y la sobrefertilización es un error frecuente.
+
+La concentración de la solución se mide como conductividad eléctrica (CE) o como ppm derivadas de ella, y la acidez como pH. Las referencias hortícolas suelen dar un pH de la zona radicular de unos 6,0–7,0 en tierra y de unos 5,5–6,5 en hidroponía o sustratos inertes. Los medidores requieren calibración periódica, y el origen del agua, la temperatura y el sustrato afectan a las lecturas. Recoger un poco de solución drenada de la maceta y medirla es una comprobación habitual de lo que reciben realmente las raíces.
+
+## Riesgos y quién debe tener cuidado
+
+El cultivo en interior implica electricidad de red cerca del agua, lámparas calientes, ventiladores y a veces productos químicos, así que los riesgos de incendio y descarga son reales. Los espacios húmedos favorecen el moho, y respirar esporas puede ser perjudicial, sobre todo con asma o inmunidad debilitada. La exposición legal varía mucho y en numerosos lugares cultivar en casa es un delito, por muy bien montado que esté el equipo.

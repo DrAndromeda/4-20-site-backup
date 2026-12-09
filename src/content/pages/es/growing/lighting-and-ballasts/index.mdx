@@ -1,0 +1,105 @@
+---
+title: "Electricidad de la iluminación: balastos, reflectores, drivers LED"
+description: "Guía neutral sobre la parte eléctrica de la iluminación de cultivo: balastos, reflectores, drivers LED, vatios, calor y seguridad eléctrica."
+answer: "Las lámparas HPS y de halogenuros metálicos son de descarga en gas y necesitan un balasto que encienda el arco y limite su corriente, que de otro modo crecería hasta destruir la lámpara. Los balastos magnéticos son pesados, sencillos y robustos; los digitales son más ligeros, silenciosos y a menudo regulables. Los LED usan un driver. Los vatios miden potencia consumida, no luz útil, y casi todo acaba como calor."
+kind: spoke
+medical: false
+updated: 2026-12-08
+faq:
+  - q: "¿Por qué una lámpara HPS o de halogenuros necesita balasto?"
+    a: "Una lámpara de descarga conduce mediante un arco eléctrico y, una vez encendido, su resistencia baja, de modo que la corriente seguiría subiendo hasta averiar la lámpara o el cableado. El balasto aporta la alta tensión de arranque y luego limita y estabiliza la corriente. Cada lámpara debe usarse con un balasto de su potencia y tipo."
+  - q: "¿Qué diferencia hay entre un balasto magnético y uno digital?"
+    a: "El magnético es una bobina pesada con núcleo de hierro, un condensador y un ignitor; es simple, duradero y a veces zumba. El digital usa electrónica de alta frecuencia: pesa menos, suele ser más silencioso y a menudo regulable, pero puede causar interferencias de radio y tolera peor el calor y la humedad."
+  - q: "¿Más vatios significa más luz para las plantas?"
+    a: "No directamente. Los vatios son la potencia eléctrica que consume el aparato. La luz que llega a las plantas depende de la eficacia (micromoles de fotones PAR por julio) y de lo bien que el reflector o la óptica la dirijan. Dos equipos con los mismos vatios pueden dar luz muy distinta, por lo que el PPFD a la altura del dosel es más útil."
+  - q: "¿A dónde va toda la electricidad que se consume?"
+    a: "Por conservación de la energía, casi toda la potencia eléctrica de la iluminación acaba como calor en la sala, porque incluso la parte emitida como luz es absorbida por hojas y paredes y las calienta. Un vatio equivale a unos 3,4 BTU por hora. Por eso la carga térmica se calcula junto con la ventilación, sea cual sea el tipo de lámpara."
+  - q: "¿Puedo hacer yo mismo la instalación eléctrica?"
+    a: "El cableado fijo, los circuitos nuevos y cualquier trabajo dentro de la carcasa de un balasto o driver debe hacerlo un electricista cualificado. Hay tensión de red y, en algunos diseños, pulsos breves de alta tensión; los errores provocan descargas e incendios. Lo mínimo es equipo certificado, con toma de tierra y protecciones adecuadas."
+related: ["growing", "growing/indoor-equipment", "growing/hydroponics", "growing/grow-tents", "growing/ventilation-and-filtration", "law"]
+sources:
+  - title: "Cannabis (Marijuana) — research topics"
+    url: "https://nida.nih.gov/research-topics/cannabis-marijuana"
+    publisher: "NIDA, U.S. National Institutes of Health"
+  - title: "Cannabis — European Drug Report topic page"
+    url: "https://www.euda.europa.eu/topics/cannabis_en"
+    publisher: "European Union Drugs Agency (EUDA)"
+  - title: "Cannabis indoor cultivation lighting — PubMed search"
+    url: "https://pubmed.ncbi.nlm.nih.gov/?term=cannabis+indoor+cultivation+lighting"
+    publisher: "PubMed, NCBI"
+---
+**Nota legal.** El cultivo de cannabis es ilegal o está restringido en muchos países, y las normas varían entre regiones y cambian con el tiempo. Esta página describe principios generales de ingeniería eléctrica con fines educativos. No es una guía de cultivo ni asesoramiento jurídico: consulta primero la ley de tu país o región. Consulta el [resumen legal](/es/law/).
+
+La página sobre el [entorno de cultivo en interior](/es/growing/indoor-equipment/) explica qué significan las mediciones de luz y compara las familias de lámparas. Aquí se baja un nivel, al material eléctrico que hay entre el enchufe y la lámpara: balastos, reflectores, drivers de LED y las cuestiones de seguridad que plantean. No se nombran ni recomiendan productos; el objetivo es explicar principios y compromisos.
+
+## Por qué las lámparas de descarga necesitan balasto
+
+El balasto es necesario porque una lámpara de descarga en gas no se comporta como una bombilla incandescente: una vez encendido el arco, cuanta más corriente circula, menor es la resistencia de la lámpara.
+
+Las lámparas de sodio de alta presión (HPS) y de halogenuros metálicos (MH) producen luz con un arco eléctrico dentro de un tubo sellado. Conectadas directamente a la red, la corriente subiría sin límite hasta que algo se quemara. El balasto cumple dos funciones:
+
+- **Arranque.** El arco necesita un pulso de alta tensión para ionizar el gas. En los sistemas HPS lo genera un ignitor, un componente aparte o integrado en el balasto, que produce pulsos breves de varios kilovoltios.
+- **Funcionamiento.** Tras el encendido, el balasto mantiene la corriente en el valor para el que se diseñó la lámpara, de modo que el arco sea estable.
+
+Lámpara y balasto forman una pareja. Son habituales potencias de 400, 600 y 1000 W, y cada una necesita un balasto de la misma potencia y del mismo tipo (sodio o halogenuros). Una pareja desajustada trabaja con corriente incorrecta, acorta la vida de la lámpara o sobrecalienta el balasto. Además, una lámpara de descarga caliente normalmente no puede reencenderse de inmediato tras un corte: tiene que enfriarse, por lo que una interrupción breve deja la sala a oscuras varios minutos.
+
+## Balastos magnéticos y digitales
+
+Las dos familias hacen el mismo trabajo con piezas distintas, y cada una tiene ventajas e inconvenientes.
+
+<ComparisonTable
+  caption="Características generales de los balastos para lámparas HPS y de halogenuros metálicos"
+  columns={['Característica', 'Magnético', 'Digital (electrónico)']}
+  rows={[
+    ['Construcción', 'Bobina con núcleo de hierro, condensador e ignitor', 'Circuito electrónico que conmuta a alta frecuencia'],
+    ['Peso', 'Pesado', 'Mucho más ligero'],
+    ['Ruido', 'Puede zumbar de forma audible', 'Normalmente silencioso'],
+    ['Calor del propio balasto', 'Apreciable', 'Suele ser menor, pero es sensible a su propio calor'],
+    ['Regulación de potencia', 'Por lo general no disponible', 'A menudo disponible'],
+    ['Interferencias de radio', 'Bajas', 'Pueden interferir con equipos de radio cercanos'],
+    ['Tolerancia a humedad y polvo', 'Robusto', 'Necesita protección frente a humedad y sobrecalentamiento'],
+    ['Compatibilidad con lámparas', 'Ligado a un tipo y potencia', 'Algunos modelos admiten varios tipos'],
+  ]}
+/>
+
+El balasto magnético es sencillo y tolerante, por lo que muchos siguen en servicio durante años. El digital ofrece un conjunto más ligero y eficiente y un control más fino, pero su electrónica soporta peor el calor, la humedad y las sobretensiones. Sea cual sea el tipo, el balasto es una fuente de calor y debe montarse donde circule el aire, no encerrado en un armario hermético. Muchas instalaciones lo sitúan fuera de la zona húmeda, lejos del agua y las salpicaduras, y lo conectan con cable de la sección adecuada.
+
+## Reflectores y campanas
+
+El reflector dirige hacia las plantas la luz que de otro modo saldría hacia los lados o hacia arriba, así que su influencia suele ser comparable a la de la propia lámpara.
+
+Una lámpara desnuda emite en todas direcciones. El reflector, también llamado campana, recoge la parte lateral y superior y la envía hacia abajo. Importan la forma y la superficie:
+
+- **Forma.** Los diseños anchos y poco profundos reparten la luz de forma uniforme sobre una superficie mayor; los estrechos y profundos la concentran. Un reparto desigual genera un centro brillante y bordes oscuros.
+- **Superficie.** Los acabados mates o difusos reparten mejor la luz; los de efecto espejo pueden crear puntos calientes. El polvo y la suciedad reducen la reflexión, así que conviene limpiar.
+- **Paredes de la sala.** Las paredes o paneles claros y reflectantes devuelven la luz dispersa al dosel, y por eso los espacios cerrados como las [carpas de cultivo](/es/growing/grow-tents/) llevan un revestimiento reflectante.
+
+Las **campanas refrigeradas por aire** son carcasas cerradas con cristal frontal y bocas para conductos. Un ventilador hace pasar aire por la lámpara y lo expulsa por un conducto, de modo que la mayor parte del calor sale del espacio en lugar de calentarlo. Así la lámpara puede situarse más cerca de las plantas y se reduce la carga sobre la refrigeración de la sala. El coste es el conducto y el ventilador adicionales, una pequeña pérdida de luz en el cristal y la necesidad de ajustar el caudal del ventilador a la campana; véase [ventilación y filtración](/es/growing/ventilation-and-filtration/).
+
+## Drivers para LED
+
+Un equipo LED no necesita balasto, pero sí un driver, que convierte la corriente alterna de la red en la corriente continua controlada que requieren los diodos.
+
+La emisión de un LED depende de la corriente que lo atraviesa, así que el driver suele ser una fuente de alimentación de corriente constante. Puede ir integrado en el equipo o en una caja aparte. Los drivers no son perfectamente eficientes, de modo que parte de la energía se pierde como calor tanto en el driver como en los diodos, y disipadores o ventiladores lo evacuan. Los diseños difieren en el control de regulación, en la tolerancia a sobretensiones y humedad, y en el factor de potencia, que mide con qué eficiencia usa la corriente de la red. Un equipo dura tanto como su driver, y con frecuencia es la primera pieza en fallar.
+
+## Vatios, luz emitida y calor
+
+Los vatios indican lo que el equipo toma de la red, no la luz que reciben las plantas. La comparación útil emplea la eficacia en micromoles de fotones PAR por julio y el PPFD a la altura del dosel, ambos explicados en la página del [entorno en interior](/es/growing/indoor-equipment/).
+
+Dos equipos con los mismos vatios pueden entregar distinta cantidad de luz aprovechable por las plantas, por el rendimiento de la lámpara, las pérdidas del balasto o driver, el diseño del reflector y el espectro. El calor es una cuestión aparte. Por conservación de la energía, esencialmente toda la electricidad que consume la iluminación acaba como calor en la sala, incluida la parte que primero salió como luz y luego fue absorbida por hojas, paredes y suelo. Un vatio equivale a unos 3,4 BTU por hora, así que un sistema de 600 W aporta unos 2000 BTU por hora. Los diseños de menor calor sobre todo cambian dónde se genera y lo fácil que es evacuarlo por un conducto. La refrigeración de la sala y los sistemas de agua, como la [hidroponía](/es/growing/hydroponics/), deben dimensionarse para esa carga.
+
+## Cableado y seguridad eléctrica
+
+La electricidad de red cerca del agua, el aire húmedo y el calor es el principal peligro de una instalación de iluminación, y la regla segura es que un electricista cualificado haga el cableado fijo.
+
+- **Electricista cualificado.** Los circuitos nuevos, los cambios en el cableado fijo y cualquier trabajo dentro de la carcasa de un balasto o driver corresponden a un profesional habilitado. No abras un balasto: contiene condensadores que pueden conservar carga tras desenchufarlo.
+- **Capacidad del circuito.** La corriente es la potencia dividida por la tensión: 1000 W a 230 V son unos 4,3 A, y a 120 V unos 8,3 A. Varias lámparas, ventiladores y calefactores en un mismo circuito pueden sobrecargarlo, y una carga continua debe quedar claramente por debajo de la capacidad del circuito.
+- **Dispositivos de protección.** Los interruptores diferenciales (llamados GFCI en algunos países) cortan la corriente ante una fuga a tierra. Complementan, pero no sustituyen, una toma de tierra correcta y los fusibles o magnetotérmicos.
+- **Cables, enchufes y temporizadores.** Los alargadores y los temporizadores baratos son causas frecuentes de sobrecalentamiento. Usa componentes dimensionados para la carga, mantén las conexiones lejos del suelo y de las salpicaduras, y deja que el cable forme un bucle por debajo de la toma para que el agua no llegue a ella.
+- **Estado del equipo.** Las ampollas agrietadas, los enchufes quemados y el aislamiento dañado deben sustituirse. La envoltura exterior dañada de una lámpara de halogenuros puede dejar pasar radiación ultravioleta nociva.
+
+## Riesgos y quién debe tener cuidado
+
+Descarga eléctrica, incendio, quemaduras y mercurio son los peligros concretos de la iluminación de cultivo, y quien no tenga formación eléctrica debe dejar la instalación en manos de un profesional.
+
+Lámparas y campanas alcanzan temperaturas suficientes para encender papel, tela y plástico y para quemar la piel. Las lámparas HPS, MH y fluorescentes contienen pequeñas cantidades de mercurio, por lo que, si una se rompe, hay que ventilar la sala y limpiar con cuidado, y las lámparas usadas suelen tratarse como residuo peligroso según la normativa local. La luz intensa con componente ultravioleta puede irritar ojos y piel con exposiciones prolongadas, así que no mires directamente una lámpara desnuda. Niños, mascotas y personas con poca experiencia deben mantenerse lejos de equipos bajo tensión, y los espacios cerrados deberían tener detección de humo. Cultivar puede ser delito donde vives, y una instalación legal debe cumplir además la normativa eléctrica local.
