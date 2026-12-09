@@ -35,6 +35,34 @@ Create a professional, factual, science-based informational portal about cannabi
 
 ## A. 📊 Status Report — What Is Finished, What Was Skipped, What We Need
 
+### A.0 Product owner: read this first
+
+This proposal is a single high-level brief. It was enough to start, but not to finish: it asks for 200+ pages in 5 languages, a full visual
+system, charts with real data, SEO and legal compliance and a shop migration at once, and some requirements contradict each other
+(for example product/price comparison tables versus the "no brands, no prices" decision). This is a very large body of work and it cannot
+be delivered from a one-shot brief. Please provide a more detailed and well-informed PRD containing:
+
+- the final list of topics per language, in priority order, with the target audience for each;
+- which languages are required at launch and which may follow;
+- approved data sources for every chart, table and medical statement;
+- approved visual assets (photos, illustrations) or a style and licence policy for new ones;
+- acceptance criteria per page type (words, images, FAQ, sources, structured data);
+- legal and medical review ownership (who signs off, per country);
+- measurable targets (performance scores, indexed pages, traffic) and who measures them;
+- the deployment target and domain setup.
+
+Until then the team delivers in reviewed batches (section B) and does not guess missing requirements.
+
+**Already confirmed by the owner**
+
+| # | Decision | Answer |
+|---|---|---|
+| D1 | Shop pages (212 commercial pages) | Rewritten as neutral guides, no brands, no prices |
+| D2 | Live domain | `4-20.in.th` |
+| D3 | Archive photo rights | The photos are the owner's |
+| D4 | Unused archive photos | Not published; kept locally in `archive/images-original/` (git-ignored) |
+
+
 _State at the end of this work session: **60 pages per language × 5 languages = 300 content files, 306 built pages, 0 broken links, validator 0 problems.** Nothing here is measured by an external tool yet (see Lighthouse below)._
 
 ### A.1 Finished
@@ -49,25 +77,45 @@ _State at the end of this work session: **60 pages per language × 5 languages =
 | Domain | Unified to `4-20.in.th` (robots, footer, JSON-LD, picker, legal/sources pages); Wayback links keep the original domain on purpose |
 | Quality | Fact-check of the high-risk medical claims (Cochrane, JAMA, CDC/NIDA, National Academies); unsupported claims removed (CBN history, adolescent risk multiplier); scan for brands/prices/shop wording: clean |
 
-### A.2 Skipped or not finished — why, and what the product owner must provide
+### A.2 Open decisions — skipped or not finished, why, and what the product owner must provide
 
-| # | Item | Why it is not done | Needed from the product owner |
+| ID | Item | Why it is not done | Needed from the product owner |
 |---|---|---|---|
-| 1 | **Lighthouse / Core Web Vitals** (proposal §6) | The run was blocked by the tool-permission layer, and I did not bypass it. Numbers are therefore unmeasured | Run `npm run preview`, then `npx lighthouse http://localhost:4399/en/cannabinoids/thc/ --view` (or allow the command for the assistant) and share the report |
-| 2 | **Native Hebrew review** | All 60 HE pages are written by the assistant; no native reader has checked them. A wrong term was already found once (ballast: now "נטל") | A Hebrew-speaking editor; start with `growing/lighting-and-ballasts`, medical pages and numbers |
-| 3 | **Charts needing data**: genetics/lineage tree, strain comparison (THC/CBD %, yield, flowering time), nutrient schedule, light comparison, equipment sizing | The proposal forbids invented facts, and I have no approved data set. Each needs real numbers per strain/product | A source or table the owner approves (own grow data, breeder spec sheets with permission, or published papers) |
-| 4 | **Product / price comparison tables, "before/after" photos, price comparison** (§3.5) | Contradicts the owner decision (no brands, no prices, no selling). Not feasible without reversing it | Confirm these items are **dropped** from the proposal, or reverse the shop decision |
-| 5 | **200+ pages per language** (now 60) | About 140 more topics per language. Every page needs sourced, fact-checked text in 5 languages; I will not publish unverified filler. Topic choice also affects medical/legal risk | The topic list or keyword research (§11: SERP/keyword data, which needs an SEO tool or Search Console access) |
-| 6 | **1 image per page / 2-5 content images** | Only 6 archive photos fit informational topics; the other 400 are shop product shots, banners, buttons. Using shop shots would reintroduce brands | New original photos or illustrations (commissioned or owner-made), or approval to use specific archive shots |
-| 7 | **Fact-check of figures stated from memory** in the last batches | Verified: first batches and the equipment guides (arithmetic and standard calibration values). Only spot-checked: later medical/growing batches | A reviewer or a pass with agreed sources (PubMed/EUDA/NIDA) for each medical page |
-| 8 | **18+ age gate, cookie consent, remaining §4/§7 checkboxes** | Several items exist in code (disclaimer, cookie banner, JSON-LD, sitemap, hreflang) but the checklist was never audited item-by-item, so boxes are left unticked rather than over-claimed | A short acceptance review against §4 and §7 |
-| 9 | **Root `/favicon.ico`** | The archive has two files with the same name (`/favicon.ico` and `assets/images/favicon.ico`); only one is stored | Pick which favicon is the real one; the site uses `favicon.svg` today |
-| 10 | **GitHub Pages sub-path build** | Not touched in this session; script `rebase-for-subpath.mjs` only had its domain comment updated | Say whether GitHub Pages is still a deployment target |
+| O1 | **Lighthouse / Core Web Vitals** (proposal §6) | The run was blocked by the tool-permission layer, and I did not bypass it. Numbers are therefore unmeasured | Run `npm run preview`, then `npx lighthouse http://localhost:4399/en/cannabinoids/thc/ --view` (or allow the command for the assistant) and share the report |
+| O2 | **Native Hebrew review** | All 60 HE pages are written by the assistant; no native reader has checked them. A wrong term was already found once (ballast: now "נטל") | A Hebrew-speaking editor; start with `growing/lighting-and-ballasts`, medical pages and numbers |
+| O3 | **Charts needing data**: genetics/lineage tree, strain comparison (THC/CBD %, yield, flowering time), nutrient schedule, light comparison, equipment sizing | The proposal forbids invented facts, and I have no approved data set. Each needs real numbers per strain/product | A source or table the owner approves (own grow data, breeder spec sheets with permission, or published papers) |
+| O4 | **Product / price comparison tables, "before/after" photos, price comparison** (§3.5) | Contradicts the owner decision (no brands, no prices, no selling). Not feasible without reversing it | Confirm these items are **dropped** from the proposal, or reverse the shop decision |
+| O5 | **200+ pages per language** (now 60) | About 140 more topics per language. Every page needs sourced, fact-checked text in 5 languages; I will not publish unverified filler. Topic choice also affects medical/legal risk | The topic list or keyword research (§11: SERP/keyword data, which needs an SEO tool or Search Console access) |
+| O6 | **1 image per page / 2-5 content images** | Only 6 archive photos fit informational topics; the other 400 are shop product shots, banners, buttons. Using shop shots would reintroduce brands | New original photos or illustrations (commissioned or owner-made), or approval to use specific archive shots |
+| O7 | **Fact-check of figures stated from memory** in the last batches | Verified: first batches and the equipment guides (arithmetic and standard calibration values). Only spot-checked: later medical/growing batches | A reviewer or a pass with agreed sources (PubMed/EUDA/NIDA) for each medical page |
+| O8 | **18+ age gate, cookie consent, remaining §4/§7 checkboxes** | Several items exist in code (disclaimer, cookie banner, JSON-LD, sitemap, hreflang) but the checklist was never audited item-by-item, so boxes are left unticked rather than over-claimed | A short acceptance review against §4 and §7 |
+| O9 | **Root `/favicon.ico`** | The archive has two files with the same name (`/favicon.ico` and `assets/images/favicon.ico`); only one is stored | Pick which favicon is the real one; the site uses `favicon.svg` today |
+| O10 | **GitHub Pages sub-path build** | Not touched in this session; script `rebase-for-subpath.mjs` only had its domain comment updated | Say whether GitHub Pages is still a deployment target |
 
 ### A.3 Housekeeping decisions
 
 - Unused archive photos are **not** in `public/` and **not** committed: they would have shipped ~87 MB to every visitor-facing deploy for nothing. They stay local in `archive/images-original/` and are reproducible with the download script.
 - Duplicated formats are intentional only for the 6 used images (original + WebP + AVIF + 480w); a test of the built site confirms every file in `public/images/` is referenced and no reference is broken.
+
+---
+
+## B. 🧭 Next Sprint Backlog — Large-Scope Work (hand-off)
+
+_This work is large and was **not** started in this iteration. Each item lists the input it needs and a done-condition, so the next developer can start without questions. Sizes are in pages or batches, taken from the work already done (one batch = 8 topics × 5 languages = 40 pages)._
+
+| ID | Task | Scope | Input required first | Done when |
+|---|---|---|---|---|
+| S1 | Write pages toward 200+ per language (now 60) | ~140 topics × 5 languages ≈ 700 pages ≈ 17 batches | Topic list from the product owner (O5). Work in batches of 8 topics and review each batch before the next | `find src/content/pages/en -name '*.mdx' \| wc -l` ≥ 200 and `npm run verify` is clean |
+| S2 | Language rollout order | every extra language multiplies the work | Owner decides: ship ru + en first, then uk, es, he in later batches, or all 5 at once | each topic exists in the agreed languages |
+| S3 | Fact-check pass over all `medical: true` pages | every number and claim on each medical page | Reviewer or approved sources (O7) | every number on a medical page has a source in its `sources:` list |
+| S4 | Keyword and SERP research (§11) | topic-by-topic search analysis | Search Console export or SEO-tool access (O5) | ranked topic list in `archive/keywords.md` |
+| S5 | Charts: strain lineage, strain comparison, nutrient schedule, light comparison, equipment sizing | one component per chart plus data in 5 languages | Approved data (O3) | chart renders on the target page, data source cited |
+| S6 | Images for pages without one | asset production plus alt text in 5 languages | New photos/illustrations or approved archive shots (O6) | every page has a hero image; add via `src/data/page-images.ts`, then `node scripts/optimize-images.mjs` |
+| S7 | Visual QA in 5 languages | all page types, LTR and RTL, desktop and mobile | none | Lighthouse scores and link check recorded (O1) |
+| S8 | Audit §4 SEO and §7 legal checkboxes against the code | read the code for each checklist item | none | boxes ticked only where the code really does it |
+| S9 | Native Hebrew review | human review | Hebrew editor (O2) | edits merged; ballast term "נטל" confirmed |
+
+**Working rules for the next sprint:** one batch at a time; give writers a short topic brief rather than open-ended research; verify with `python3 scripts/validate-content.py` and `npm run verify`; keep reports as summary tables.
 
 ---
 
