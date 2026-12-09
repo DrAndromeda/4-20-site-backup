@@ -3,6 +3,10 @@ import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const DIST = 'dist';
+// When built for the GitHub Pages sub-path (GITHUB_PAGES_BASE_URL set),
+// asset URLs carry that prefix; strip it before validating against dist/.
+const BASE = (process.env.GITHUB_PAGES_BASE_URL || '').replace(/\/+$/, '');
+const stripBase = (u) => BASE && (u === BASE || u.startsWith(BASE + '/')) ? u.slice(BASE.length) || '/' : u;
 const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
 const htmlFiles = walk(DIST).filter((f) => f.endsWith('.html'));
 const exists = (url) => {
@@ -15,7 +19,8 @@ let errors = 0;
 const err = (f, m) => { errors++; console.error(`✗ ${relative(DIST, f)}: ${m}`); };
 for (const f of htmlFiles) {
   const h = readFileSync(f, 'utf8');
-  for (const m of h.matchAll(/(?:href|src)="(\/[^"]*)"/g)) if (!m[1].startsWith('//') && !exists(m[1])) err(f, `broken link ${m[1]}`);
+  for (const m of h.matchAll(/(?:href|src)="(\/[^"]*)"/g)) if (!m[1].startsWith('//') && !exists(stripBase(m[1]))) err(f, `broken link ${m[1]}`);
+  for (const m of h.matchAll(/srcset="([^"]*)"/g)) for (const part of m[1].split(',')) { const u = part.trim().split(/\s+/)[0]; if (u.startsWith('/') && !u.startsWith('//') && !exists(stripBase(u))) err(f, `broken srcset ${u}`); }
   for (const m of h.matchAll(/hreflang="[^"]+" href="https:\/\/4-20\.(?:in\.th|com\.ua)([^"]*)"/g)) if (!exists(m[1])) err(f, `hreflang target missing ${m[1]}`);
   if (f.endsWith('index.html') && !/<meta name="robots" content="noindex/.test(h)) {
     if (!/<title>[^<]{10,}/.test(h)) err(f, 'missing/short title');

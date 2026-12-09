@@ -27,7 +27,11 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       # Build exactly like production, check links, then rebase URLs for the /<repo>/ sub-path.
+      # BASE_URL comes from configure-pages so PageImage emits /<repo>/images/... directly;
+      # rebase-for-subpath remains a safety net for any other root-absolute URLs.
       - run: npm run verify
+        env:
+          GITHUB_PAGES_BASE_URL: ${{ steps.pages.outputs.base_path }}
       - run: node scripts/rebase-for-subpath.mjs "${{ steps.pages.outputs.base_path }}"
       - uses: actions/upload-pages-artifact@v3
         with:

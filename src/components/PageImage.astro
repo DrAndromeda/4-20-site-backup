@@ -3,7 +3,10 @@ import type { PageImage } from '../data/page-images';
 import type { Lang } from '../i18n/ui';
 interface Props { image: PageImage; lang: Lang; priority?: boolean }
 const { image, lang, priority = false } = Astro.props;
-const base = `/images/${image.file}`;
+// Respect Astro `base` (set only for the GitHub Pages sub-path build via
+// env in astro.config.mjs); empty on the production 4-20.in.th build.
+const root = (import.meta.env.BASE_URL ?? '').replace(/\/+$/, '');
+const base = `${root}/images/${image.file}`;
 const small = image.w > 480;
 const set = (fmt: string) => small ? `${base}-480w.${fmt} 480w, ${base}.${fmt} ${image.w}w` : `${base}.${fmt}`;
 const sizes = '(min-width: 1100px) 740px, (min-width: 740px) 680px, 100vw';
@@ -12,7 +15,7 @@ const sizes = '(min-width: 1100px) 740px, (min-width: 740px) 680px, 100vw';
   <picture>
     <source type="image/avif" srcset={set('avif')} sizes={sizes} />
     <source type="image/webp" srcset={set('webp')} sizes={sizes} />
-    <img src={`/images/original/${image.file}.${image.ext}`} alt={image.alt[lang]} width={image.w} height={image.h}
+    <img src={`${root}/images/original/${image.file}.${image.ext}`} alt={image.alt[lang]} width={image.w} height={image.h}
       loading={priority ? 'eager' : 'lazy'} decoding="async" fetchpriority={priority ? 'high' : undefined} />
   </picture>
 </figure>
