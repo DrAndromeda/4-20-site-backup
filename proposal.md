@@ -33,17 +33,55 @@ Create a professional, factual, science-based informational portal about cannabi
 
 ---
 
+## A. 📊 Status Report — What Is Finished, What Was Skipped, What We Need
+
+_State at the end of this work session: **60 pages per language × 5 languages = 300 content files, 306 built pages, 0 broken links, validator 0 problems.** Nothing here is measured by an external tool yet (see Lighthouse below)._
+
+### A.1 Finished
+
+| Area | Result |
+|---|---|
+| Hebrew (HE) | Locale, RTL layout (`rtl.css`, `dir="rtl"`), Noto Sans Hebrew, language switcher, hreflang/sitemap, 60 Hebrew pages. Numeric ranges fixed for RTL |
+| Images | 412 archive originals downloaded; 6 informational photos published as AVIF/WebP/original with dimensions and per-language alt text on 41 topics × 5 languages; also used as `og:image` and in Article JSON-LD |
+| Content | 22 → 60 pages per language. New: hydroponics, outdoor, indoor equipment, hashish, pain, health effects, THC vs CBD, CBN, CBG, pinene, caryophyllene, linalool, humulene, harvest & curing, endocannabinoid system, THCA, approved medicines, cannabis use disorder, pregnancy & adolescence, edibles safety, driving, synthetic cannabinoids, drug interactions, mental health, training, light cycles, humidity/VPD, water quality, organic soil + 9 neutral equipment guides |
+| Visuals | `PlantAnatomy` SVG (original), `StageTimeline` (growth cycle) on the lifecycle page, `PageImage` component |
+| Shop → guides | 212 commercial pages were **not** migrated (owner decision); their categories became 9 brand-free, price-free guides (`archive/migration-map.md`) |
+| Domain | Unified to `4-20.in.th` (robots, footer, JSON-LD, picker, legal/sources pages); Wayback links keep the original domain on purpose |
+| Quality | Fact-check of the high-risk medical claims (Cochrane, JAMA, CDC/NIDA, National Academies); unsupported claims removed (CBN history, adolescent risk multiplier); scan for brands/prices/shop wording: clean |
+
+### A.2 Skipped or not finished — why, and what the product owner must provide
+
+| # | Item | Why it is not done | Needed from the product owner |
+|---|---|---|---|
+| 1 | **Lighthouse / Core Web Vitals** (proposal §6) | The run was blocked by the tool-permission layer, and I did not bypass it. Numbers are therefore unmeasured | Run `npm run preview`, then `npx lighthouse http://localhost:4399/en/cannabinoids/thc/ --view` (or allow the command for the assistant) and share the report |
+| 2 | **Native Hebrew review** | All 60 HE pages are written by the assistant; no native reader has checked them. A wrong term was already found once (ballast: now "נטל") | A Hebrew-speaking editor; start with `growing/lighting-and-ballasts`, medical pages and numbers |
+| 3 | **Charts needing data**: genetics/lineage tree, strain comparison (THC/CBD %, yield, flowering time), nutrient schedule, light comparison, equipment sizing | The proposal forbids invented facts, and I have no approved data set. Each needs real numbers per strain/product | A source or table the owner approves (own grow data, breeder spec sheets with permission, or published papers) |
+| 4 | **Product / price comparison tables, "before/after" photos, price comparison** (§3.5) | Contradicts the owner decision (no brands, no prices, no selling). Not feasible without reversing it | Confirm these items are **dropped** from the proposal, or reverse the shop decision |
+| 5 | **200+ pages per language** (now 60) | About 140 more topics per language. Every page needs sourced, fact-checked text in 5 languages; I will not publish unverified filler. Topic choice also affects medical/legal risk | The topic list or keyword research (§11: SERP/keyword data, which needs an SEO tool or Search Console access) |
+| 6 | **1 image per page / 2-5 content images** | Only 6 archive photos fit informational topics; the other 400 are shop product shots, banners, buttons. Using shop shots would reintroduce brands | New original photos or illustrations (commissioned or owner-made), or approval to use specific archive shots |
+| 7 | **Fact-check of figures stated from memory** in the last batches | Verified: first batches and the equipment guides (arithmetic and standard calibration values). Only spot-checked: later medical/growing batches | A reviewer or a pass with agreed sources (PubMed/EUDA/NIDA) for each medical page |
+| 8 | **18+ age gate, cookie consent, remaining §4/§7 checkboxes** | Several items exist in code (disclaimer, cookie banner, JSON-LD, sitemap, hreflang) but the checklist was never audited item-by-item, so boxes are left unticked rather than over-claimed | A short acceptance review against §4 and §7 |
+| 9 | **Root `/favicon.ico`** | The archive has two files with the same name (`/favicon.ico` and `assets/images/favicon.ico`); only one is stored | Pick which favicon is the real one; the site uses `favicon.svg` today |
+| 10 | **GitHub Pages sub-path build** | Not touched in this session; script `rebase-for-subpath.mjs` only had its domain comment updated | Say whether GitHub Pages is still a deployment target |
+
+### A.3 Housekeeping decisions
+
+- Unused archive photos are **not** in `public/` and **not** committed: they would have shipped ~87 MB to every visitor-facing deploy for nothing. They stay local in `archive/images-original/` and are reproducible with the download script.
+- Duplicated formats are intentional only for the 6 used images (original + WebP + AVIF + 480w); a test of the built site confirms every file in `public/images/` is referenced and no reference is broken.
+
+---
+
 ## 1. 🌐 Languages — Add Hebrew (HE)
 
 **Current:** RU (default), UK, EN, ES
 **Add:** **HE (Hebrew / עברית)**
 
-- [ ] Add `"he"` to `src/i18n/ui.ts` and `astro.config.mjs`
-- [ ] Create `src/content/pages/he/` with all translated pages
-- [ ] Configure **RTL** (right-to-left) layout for Hebrew
-- [ ] Add language switcher in UI
-- [ ] Hebrew-specific fonts (Assistant, Noto Sans Hebrew)
-- [ ] Native content — NOT translation from other languages
+- [x] Add `"he"` to `src/i18n/ui.ts` and `astro.config.mjs`
+- [x] Create `src/content/pages/he/` — 22 pages (same set as RU/UK/EN/ES); needs native-speaker review
+- [x] Configure **RTL** (right-to-left) layout for Hebrew (`dir` in Base layout, `src/styles/rtl.css`)
+- [x] Add language switcher in UI
+- [x] Hebrew-specific fonts (Noto Sans Hebrew Variable)
+- [x] Native content — NOT translation from other languages (written independently; review pending)
 - [ ] Cultural adaptation for Israeli audience
 
 ---
@@ -59,12 +97,12 @@ Create a professional, factual, science-based informational portal about cannabi
 | GIF (animations, buttons) | 12 |
 | ICO (favicon) | 1 |
 
-- [ ] **Download ALL 409 images** from Wayback Machine
-- [ ] Save originals to `public/images/original/` — **NEVER delete**
-- [ ] Create optimized copies (WebP, srcset, AVIF) in `public/images/`
+- [x] **Download ALL images** from Wayback Machine (412 files saved from 413 index entries; `scripts/download-archive-images.py`)
+- [x] Keep the full set of archive originals in `archive/images-original/` (git-ignored reservoir, 412 files, ~65 MB, **never deployed**; re-create with `python3 scripts/download-archive-images.py`). `public/` holds only the images that pages actually use
+- [x] Create optimized copies (WebP, AVIF, 480w srcset variant) **only for used images** in `public/images/` (`scripts/optimize-images.mjs` reads the `file:` entries of `src/data/page-images.ts`). 6 images → 30 files, 3.2 MB. Each used image exists as original + WebP + AVIF (+480w) on purpose: `<picture>` serves AVIF, then WebP, then the original as fallback and as `og:image`
 - [ ] Minimum **1 image per page**
 - [ ] Alt-texts on all images
-- [ ] Preserve original filenames
+- [x] Preserve original filenames
 
 ---
 
@@ -98,7 +136,7 @@ Create a professional, factual, science-based informational portal about cannabi
 ❌ Inventing facts, studies, statistics
 
 ### Content Migration
-- [ ] Analyze ALL blocks from old site (200+ pages from `archive/cdx-index.txt`)
+- [x] Analyze ALL blocks from old site (200+ pages from `archive/cdx-index.txt`) — see `archive/migration-map.md`; 212 commercial shop pages await an owner decision (conflicts with no-promotion rule)
 - [ ] Transfer everything — **do not lose anything**
 - [ ] Improve and supplement content
 - [ ] Never remove existing content — only add and improve
@@ -113,9 +151,9 @@ Every page MUST include rich visual content. No plain text pages.
 ### Requirements:
 
 **Images (картинки):**
-- [ ] **Hero image** (800×533px minimum) — thematic photo matching the page topic
+- [~] **Hero image** — `PageImage` (AVIF/WebP/original, dimensions, per-language alt) on 41 topics × 5 languages; mapping in `src/data/page-images.ts`. Photo rights confirmed by the owner ("they are mine"). Pages without a suitable archive photo still have none
 - [ ] **Content images** — 2-5 per page showing products, equipment, or processes
-- [ ] **Original archive photos** — restored from Wayback Machine (409 total)
+- [~] **Original archive photos** — all 412 restored locally; only the 6 that fit informational topics are published (the rest are shop product shots, banners and icons — see section A below)
 - [ ] **Consistent style** — all images either product shots or infographics
 
 **Lists (списки):**
@@ -125,7 +163,7 @@ Every page MUST include rich visual content. No plain text pages.
 - [ ] **Checklist items** with `<input type="checkbox">` for interactive guides
 
 **Infographics (инфографики):**
-- [ ] **Growth cycle infographic** — seed → sprout → veg → flower → harvest timeline
+- [x] **Growth cycle infographic** — seed → sprout → veg → flower → harvest timeline (`StageTimeline` on growing/lifecycle, 5 languages)
 - [ ] **Nutrient schedule** — visual feeding chart (N-P-K ratios, pH ranges)
 - [ ] **Light setup comparison** — HPS vs LED vs CFL in infographic format
 - [ ] **Equipment sizing guide** — tent size vs light wattage vs plant count
@@ -134,7 +172,7 @@ Every page MUST include rich visual content. No plain text pages.
 - [ ] **Setup diagrams** — grow tent layout, ventilation flow, hydroponic system
 - [ ] **Electrical diagrams** — ballast wiring, timer setup, exhaust configuration
 - [ ] **Water flow diagrams** — drip system, autopot, hydroponic circulation
-- [ ] **Morphology diagrams** — plant anatomy (node, internode, calyx, trichome)
+- [x] **Morphology diagrams** — plant anatomy (node, internode, calyx, trichome): `PlantAnatomy` SVG on the about page, 5 languages
 
 **Comparison charts (сравнение):**
 - [ ] **Product comparison tables** — side-by-side specs, prices, ratings
@@ -284,6 +322,15 @@ Every page MUST include rich visual content. No plain text pages.
 | Sep 2026 | Brand design system (colors, typography, components) |
 | Dec 2026 | Archive index (cdx-index.txt) with 743 entries |
 | Dec 2026 | Comprehensive ТЗ in Issue #3 |
+| Dec 2026 | Hebrew (HE): i18n, RTL stylesheet, Noto Sans Hebrew, switcher, 22 pages |
+| Dec 2026 | Archive images downloaded (`archive/images-original`, git-ignored); WebP/AVIF/original published only for the 6 used images |
+| Dec 2026 | Batch 5, 8 topics × 5 languages (training & pruning, light cycles, humidity/temperature/VPD, water quality, organic soil, synthetic cannabinoids, drug interactions, mental health): 300 content files |
+| Dec 2026 | 8 more topics × 5 languages (endocannabinoid system, THCA/decarboxylation, approved medicines, CUD, pregnancy & adolescence, edibles harm-reduction, driving & impairment, humulene): 260 content files, 266 pages built |
+| Dec 2026 | Domain unified to 4-20.in.th (robots, footer, JSON-LD, picker); shop categories rewritten as 9 neutral brand-free guides × 5 languages (site: 220 content files, 226 pages built) |
+| Dec 2026 | 6 more topics × 5 languages (CBN, CBG, pinene, caryophyllene, linalool, harvest-and-curing): site now 175 content files; CBN sleep/NCCIH claims corrected after fact-check |
+| Dec 2026 | `PlantAnatomy` SVG; fact-check of pain/health figures against Cochrane/CDC/JAMA sources (wording corrected in 5 languages) |
+| Dec 2026 | `PageImage` + `StageTimeline` components, RTL numeric-range fix (LRM) in Hebrew content |
+| Dec 2026 | Archive pages classified (`archive/migration-map.md`): 24 informational, 212 commercial, 8 utility; 7 new educational topics × 5 languages written (35 pages) |
 
 ---
 
