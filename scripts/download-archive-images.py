@@ -11,7 +11,7 @@ limit = int(sys.argv[sys.argv.index("--limit")+1]) if "--limit" in sys.argv else
 rows = []
 for line in (root / "archive/cdx-index.txt").read_text().splitlines():
     p = line.split()
-    if len(p) >= 4 and p[2].startswith("image/") and p[3] == "200":
+    if len(p) >= 4 and p[3].startswith("image/") and p[2] == "200":  # cdx cols: timestamp original statuscode mimetype
         rows.append((p[0], p[1]))
 
 seen = collections.Counter()
