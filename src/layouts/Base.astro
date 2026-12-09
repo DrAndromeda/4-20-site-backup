@@ -30,7 +30,7 @@ const fullTitle = path === '/' ? `${title} | 4-20` : `${title} — 4-20`;
 const ld = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} dir={LANG_META[lang].dir}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

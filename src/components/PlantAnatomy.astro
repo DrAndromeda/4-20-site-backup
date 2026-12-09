@@ -1,0 +1,80 @@
+---
+/** Original schematic of a cannabis branch (node, internode, fan leaf, flower cluster) with a capitate-stalked trichome inset. Labels localized. */
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang; caption?: string }
+const { lang, caption } = Astro.props;
+const L: Record<Lang, Record<string, string>> = {
+  en: { cap: 'Schematic: parts of a cannabis plant (not to scale)', stem: 'Main stem', node: 'Node', inter: 'Internode', leaf: 'Fan leaf (leaflets)', pet: 'Petiole', flower: 'Flower cluster (inflorescence)', calyx: 'Calyx', pistil: 'Pistils (stigmas)', tri: 'Capitate-stalked trichome', head: 'Gland head', stalk: 'Stalk', zoom: 'Magnified detail' },
+  ru: { cap: 'Схема: части растения каннабиса (без масштаба)', stem: 'Главный стебель', node: 'Узел', inter: 'Междоузлие', leaf: 'Веерный лист (листочки)', pet: 'Черешок', flower: 'Соцветие', calyx: 'Чашечка (calyx)', pistil: 'Пестики (рыльца)', tri: 'Головчатый трихом на ножке', head: 'Железистая головка', stalk: 'Ножка', zoom: 'Увеличенный фрагмент' },
+  uk: { cap: 'Схема: частини рослини канабісу (без масштабу)', stem: 'Головне стебло', node: 'Вузол', inter: 'Міжвузля', leaf: 'Віялове листя (листочки)', pet: 'Черешок', flower: 'Суцвіття', calyx: 'Чашечка (calyx)', pistil: 'Песточки (приймочки)', tri: 'Головчастий трихом на ніжці', head: 'Залозиста голівка', stalk: 'Ніжка', zoom: 'Збільшений фрагмент' },
+  es: { cap: 'Esquema: partes de la planta de cannabis (sin escala)', stem: 'Tallo principal', node: 'Nudo', inter: 'Entrenudo', leaf: 'Hoja palmeada (folíolos)', pet: 'Pecíolo', flower: 'Inflorescencia', calyx: 'Cáliz', pistil: 'Pistilos (estigmas)', tri: 'Tricoma capitado pedunculado', head: 'Cabeza glandular', stalk: 'Pedúnculo', zoom: 'Detalle ampliado' },
+  he: { cap: 'תרשים: חלקי צמח הקנאביס (ללא קנה מידה)', stem: 'גבעול ראשי', node: 'פרק (צומת)', inter: 'מרווח בין פרקים', leaf: 'עלה מניפה (עלעלים)', pet: 'עוקץ העלה', flower: 'תפרחת', calyx: 'גביע', pistil: 'עמודי עלי (סטיגמות)', tri: 'טריכום ראשי על גבעול', head: 'ראש בלוטי', stalk: 'גבעול', zoom: 'הגדלה' },
+};
+const t = L[lang];
+const leaflets = [-70, -42, -14, 14, 42, 70].map((a) => a); // fan of leaflets, drawn from the petiole tip
+---
+<figure class="pa">
+  <figcaption>{caption ?? t.cap}</figcaption>
+  <svg viewBox="-24 0 854 470" role="img" aria-labelledby="pa-title" dir="ltr" style="unicode-bidi: isolate">
+    <title id="pa-title">{caption ?? t.cap}</title>
+    <!-- leader lines -->
+    <g stroke="var(--text-3)" stroke-width="1" fill="none">
+      <path d="M212 70 L282 84" />
+      <path d="M212 215 L290 215" />
+      <path d="M212 300 L286 300" />
+      <path d="M212 405 L292 405" />
+      <path d="M516 40 L318 42" />
+      <path d="M516 76 L324 92" />
+      <path d="M516 140 L440 215" />
+      <path d="M400 392 L352 288" />
+    </g>
+    <!-- main stem -->
+    <path d="M300 450 L300 120" stroke="var(--brand-dark, #2f8f1b)" stroke-width="16" stroke-linecap="round" fill="none" />
+    <circle cx="300" cy="300" r="13" fill="none" stroke="var(--brand)" stroke-width="3" />
+    <!-- internode extent -->
+    <path d="M326 300 L326 150" stroke="var(--accent-text)" stroke-width="1.5" stroke-dasharray="4 4" fill="none" />
+    <!-- petiole + fan leaf -->
+    <path d="M308 298 Q345 296 380 270" stroke="var(--brand-dark, #2f8f1b)" stroke-width="6" fill="none" stroke-linecap="round" />
+    <g transform="translate(380 270) rotate(-25)" fill="var(--brand)" fill-opacity=".75" stroke="var(--brand-dark, #2f8f1b)" stroke-width="1.5">
+      {[-70, -42, -14, 14, 42, 70].map((a) => <path d="M0 0 C 22 -16 34 -16 90 0 C 34 16 22 16 0 0 Z" transform={`rotate(${a})`} />)}
+    </g>
+    <!-- flower cluster -->
+    <g transform="translate(300 120)">
+      <ellipse cx="0" cy="-30" rx="36" ry="62" fill="var(--brand)" fill-opacity=".55" stroke="var(--brand-dark, #2f8f1b)" stroke-width="1.5" />
+      {[[-16,-62],[12,-74],[-8,-34],[16,-44],[-20,-14]].map(([x,y]) => (
+        <g transform={`translate(${x} ${y})`}>
+          <path d="M0 0 C -7 -2 -9 9 0 16 C 9 9 7 -2 0 0 Z" fill="var(--brand-light, #7ee26a)" stroke="var(--brand-dark, #2f8f1b)" stroke-width="1" />
+          <path d="M0 0 Q -7 -16 -14 -22 M0 0 Q 7 -16 14 -24" stroke="var(--text)" stroke-width="1.8" fill="none" stroke-linecap="round" />
+        </g>
+      ))}
+    </g>
+    <!-- labels -->
+    <g font-size="15" fill="var(--text)" font-family="var(--font-body)">
+      <text x="208" y="74" text-anchor="end">{t.flower}</text>
+      <text x="208" y="219" text-anchor="end">{t.inter}</text>
+      <text x="208" y="304" text-anchor="end">{t.node}</text>
+      <text x="208" y="409" text-anchor="end">{t.stem}</text>
+      <text x="522" y="44">{t.pistil}</text>
+      <text x="522" y="80">{t.calyx}</text>
+      <text x="522" y="144">{t.leaf}</text>
+      <text x="400" y="414" text-anchor="middle">{t.pet}</text>
+    </g>
+    <!-- trichome inset -->
+    <g transform="translate(715 330)">
+      <rect x="-105" y="-110" width="210" height="205" rx="14" fill="var(--bg-alt)" stroke="var(--border-strong)" />
+      <text x="0" y="-88" text-anchor="middle" font-size="13" fill="var(--text-2)" font-family="var(--font-body)">{t.zoom}</text>
+      <path d="M0 40 L0 -6" stroke="var(--text-2)" stroke-width="6" stroke-linecap="round" />
+      <circle cx="0" cy="-30" r="26" fill="var(--brand-light, #7ee26a)" fill-opacity=".7" stroke="var(--brand-dark, #2f8f1b)" stroke-width="2" />
+      <g font-size="13" fill="var(--text)" font-family="var(--font-body)">
+        <text x="0" y="-66" text-anchor="middle">{t.head}</text>
+        <text x="-14" y="22" text-anchor="end">{t.stalk}</text>
+        <text x="0" y="76" text-anchor="middle" font-weight="700" font-size="12">{t.tri}</text>
+      </g>
+    </g>
+  </svg>
+</figure>
+<style>
+  .pa { margin: 32px 0; padding: clamp(14px, 3vw, 24px); border: 1px solid var(--border); border-radius: 22px; background: var(--surface); box-shadow: var(--shadow); }
+  .pa figcaption { font: 800 1.02rem/1.3 var(--font-head); margin: 0 0 12px; }
+  .pa svg { display: block; width: 100%; height: auto; }
+</style>

@@ -10,9 +10,9 @@ import Logo from '../components/Logo.astro';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>4-20</title>
     <meta name="robots" content="noindex,follow" />
-    <link rel="canonical" href="https://4-20.com.ua/en/" />
-    {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={`https://4-20.com.ua/${l}/`} />)}
-    <link rel="alternate" hreflang="x-default" href="https://4-20.com.ua/en/" />
+    <link rel="canonical" href="https://4-20.in.th/en/" />
+    {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={`https://4-20.in.th/${l}/`} />)}
+    <link rel="alternate" hreflang="x-default" href="https://4-20.in.th/en/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
     <noscript><meta http-equiv="refresh" content="3;url=/ru/" /></noscript>
@@ -28,7 +28,7 @@ import Logo from '../components/Logo.astro';
       try {
         var saved = localStorage.getItem('lang');
         var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
-        var map = { ru: 'ru', uk: 'uk', en: 'en', es: 'es' };
+        var map = { ru: 'ru', uk: 'uk', en: 'en', es: 'es', he: 'he', iw: 'he' };
         // relative on purpose: works at the domain root and under a sub-path (GitHub Pages preview)
         location.replace((map[saved] || map[nav] || 'en') + '/');
       } catch (e) {}

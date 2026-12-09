@@ -8,13 +8,13 @@ export default defineConfig({
   build: { format: 'directory' },
   i18n: {
     defaultLocale: 'ru',
-    locales: ['ru', 'uk', 'en', 'es'],
+    locales: ['ru', 'uk', 'en', 'es', 'he'],
     routing: { prefixDefaultLocale: true, redirectToDefaultLocale: false },
   },
   integrations: [
     mdx(),
     sitemap({
-      i18n: { defaultLocale: 'ru', locales: { ru: 'ru', uk: 'uk', en: 'en', es: 'es' } },
+      i18n: { defaultLocale: 'ru', locales: { ru: 'ru', uk: 'uk', en: 'en', es: 'es', he: 'he' } },
     }),
   ],
 });

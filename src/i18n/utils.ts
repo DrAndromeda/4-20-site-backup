@@ -17,7 +17,7 @@ export function localePath(lang: Lang, path = '/'): string {
 
 /** Strip the language prefix from a pathname. */
 export function stripLang(pathname: string): string {
-  const m = pathname.match(/^\/(ru|uk|en|es)(\/.*)?$/);
+  const m = pathname.match(/^\/(ru|uk|en|es|he)(\/.*)?$/);
   return m ? m[2] || '/' : pathname;
 }
 

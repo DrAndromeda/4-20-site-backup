@@ -16,7 +16,7 @@ const err = (f, m) => { errors++; console.error(`✗ ${relative(DIST, f)}: ${m}`
 for (const f of htmlFiles) {
   const h = readFileSync(f, 'utf8');
   for (const m of h.matchAll(/(?:href|src)="(\/[^"]*)"/g)) if (!m[1].startsWith('//') && !exists(m[1])) err(f, `broken link ${m[1]}`);
-  for (const m of h.matchAll(/hreflang="[^"]+" href="https:\/\/4-20\.com\.ua([^"]*)"/g)) if (!exists(m[1])) err(f, `hreflang target missing ${m[1]}`);
+  for (const m of h.matchAll(/hreflang="[^"]+" href="https:\/\/4-20\.(?:in\.th|com\.ua)([^"]*)"/g)) if (!exists(m[1])) err(f, `hreflang target missing ${m[1]}`);
   if (f.endsWith('index.html') && !/<meta name="robots" content="noindex/.test(h)) {
     if (!/<title>[^<]{10,}/.test(h)) err(f, 'missing/short title');
     if (!/<meta name="description" content="[^"]{50,}/.test(h)) err(f, 'missing/short description');

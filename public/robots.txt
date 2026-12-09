@@ -12,4 +12,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://4-20.com.ua/sitemap-index.xml
+Sitemap: https://4-20.in.th/sitemap-index.xml

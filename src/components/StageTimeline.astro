@@ -1,0 +1,38 @@
+---
+/** Vertical/horizontal step timeline (semantic <ol>, no JS, RTL-safe). Content-only: pass stages you have already stated in the page text. */
+interface Step { label: string; duration?: string; note?: string }
+interface Props { caption: string; steps: Step[] }
+const { caption, steps } = Astro.props;
+---
+<figure class="stl">
+  <figcaption>{caption}</figcaption>
+  <ol>
+    {steps.map((s, i) => (
+      <li>
+        <span class="stl__n" aria-hidden="true">{i + 1}</span>
+        <div>
+          <p class="stl__h"><strong>{s.label}</strong>{s.duration && <span class="stl__d">{s.duration}</span>}</p>
+          {s.note && <p class="stl__t">{s.note}</p>}
+        </div>
+      </li>
+    ))}
+  </ol>
+</figure>
+<style>
+  .stl { margin: 32px 0; padding: clamp(18px, 3vw, 28px); border: 1px solid var(--border); border-radius: 22px; background: var(--surface); box-shadow: var(--shadow); }
+  .stl figcaption { font: 800 1.02rem/1.3 var(--font-head); margin: 0 0 18px; }
+  .stl ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: none; }
+  .stl li { position: relative; display: grid; grid-template-columns: 36px 1fr; gap: 14px; padding-bottom: 20px; }
+  .stl li:last-child { padding-bottom: 0; }
+  .stl li:not(:last-child)::before { content: ''; position: absolute; inset-block: 36px 0; inset-inline-start: 17px; width: 2px; background: var(--border-strong); }
+  .stl__n { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: var(--brand); color: var(--brand-ink); font: 800 .9rem/1 var(--font-mono); }
+  .stl__h { margin: 4px 0 2px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .stl__d { font: 700 .82rem/1 var(--font-mono); color: var(--accent-text); }
+  .stl__t { margin: 0; color: var(--text-2); font-size: .94rem; line-height: 1.55; }
+  @media (min-width: 900px) {
+    .stl ol { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+    .stl li { grid-template-columns: 1fr; padding: 0; }
+    .stl li:not(:last-child)::before { inset-block: 17px auto; inset-inline: 44px calc(-16px - 0px); width: auto; height: 2px; }
+    .stl__h { margin-top: 12px; }
+  }
+</style>

@@ -1,0 +1,22 @@
+---
+import type { PageImage } from '../data/page-images';
+import type { Lang } from '../i18n/ui';
+interface Props { image: PageImage; lang: Lang; priority?: boolean }
+const { image, lang, priority = false } = Astro.props;
+const base = `/images/${image.file}`;
+const small = image.w > 480;
+const set = (fmt: string) => small ? `${base}-480w.${fmt} 480w, ${base}.${fmt} ${image.w}w` : `${base}.${fmt}`;
+const sizes = '(min-width: 1100px) 740px, (min-width: 740px) 680px, 100vw';
+---
+<figure class="pimg">
+  <picture>
+    <source type="image/avif" srcset={set('avif')} sizes={sizes} />
+    <source type="image/webp" srcset={set('webp')} sizes={sizes} />
+    <img src={`/images/original/${image.file}.${image.ext}`} alt={image.alt[lang]} width={image.w} height={image.h}
+      loading={priority ? 'eager' : 'lazy'} decoding="async" fetchpriority={priority ? 'high' : undefined} />
+  </picture>
+</figure>
+<style>
+  .pimg { margin: 0 0 28px; max-width: 74ch; }
+  .pimg img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--border); background: var(--bg-alt); }
+</style>

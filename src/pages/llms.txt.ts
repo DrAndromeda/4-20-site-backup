@@ -9,7 +9,7 @@ export const GET: APIRoute = async ({ site }) => {
   const lines = [
     '# 4-20',
     '',
-    '> Fact-based, multilingual (ru, uk, en, es) educational reference about cannabis: cannabinoids, terpenes, cultivation, consumption harm-reduction, law. Not medical advice. No promotion of use.',
+    '> Fact-based, multilingual (ru, uk, en, es, he) educational reference about cannabis: cannabinoids, terpenes, cultivation, consumption harm-reduction, law. Not medical advice. No promotion of use.',
     '',
     'Each language is written natively (not machine-translated). Full text of all pages: ' + origin + '/llms-full.txt',
   ];

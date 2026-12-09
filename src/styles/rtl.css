@@ -1,0 +1,52 @@
+/* RTL (Hebrew) overrides. Component styles are scoped, so selectors are prefixed with html[dir=rtl] to out-rank them. */
+html[dir='rtl'] {
+  --font-body: 'Noto Sans Hebrew Variable', 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-head: 'Noto Sans Hebrew Variable', 'Manrope Variable', system-ui, sans-serif;
+}
+/* Hebrew has no case and reads badly with negative tracking / uppercase */
+html[dir='rtl'] h1, html[dir='rtl'] h2, html[dir='rtl'] h3, html[dir='rtl'] h4,
+html[dir='rtl'] .card-link__title { letter-spacing: 0; }
+html[dir='rtl'] .eyebrow { letter-spacing: 0; text-transform: none; }
+
+html[dir='rtl'] .skip-link { left: auto; right: 8px; }
+html[dir='rtl'] .totop { right: auto; left: max(16px, env(safe-area-inset-left)); }
+html[dir='rtl'] .card-link__title { padding-right: 0; padding-left: 44px; }
+html[dir='rtl'] .card-link__go { right: auto; left: 20px; }
+html[dir='rtl'] .card-link__go::before { transform: rotate(-135deg); }
+html[dir='rtl'] .body > table th, html[dir='rtl'] .body > table td,
+html[dir='rtl'] caption, html[dir='rtl'] th, html[dir='rtl'] td { text-align: right; }
+html[dir='rtl'] .pick__lang .card-link__go { right: auto; left: 14px; }
+
+html[dir='rtl'] .lm__list { right: auto; left: 0; }
+html[dir='rtl'] .ck { left: var(--gutter); right: var(--gutter); }
+html[dir='rtl'] .disc strong { margin-right: 0; margin-left: .5em; }
+html[dir='rtl'] .disc strong::after { margin-left: 0; margin-right: .5em; }
+
+html[dir='rtl'] .tg li::after { left: auto; right: 22px; }
+html[dir='rtl'] .tg__dot { right: auto; left: 18px; }
+html[dir='rtl'] .tg__go { right: auto; left: 16px; }
+html[dir='rtl'] .tg li:has(.tg__link) h3 { padding-right: 0; padding-left: 48px; }
+
+html[dir='rtl'] .bc li:not(:last-child)::after { transform: rotate(-135deg); }
+html[dir='rtl'] .bc li:first-child a { margin-left: 0; margin-right: -8px; }
+
+html[dir='rtl'] tbody th { left: auto; right: 0; }
+html[dir='rtl'] td.on.s::before { left: auto; right: 3px; border-radius: 0 8px 8px 0; }
+html[dir='rtl'] td.on.e::before { right: auto; left: 3px; border-radius: 8px 0 0 8px; }
+
+html[dir='rtl'] .toc-d a::before, html[dir='rtl'] .toc-m a::before { left: auto; right: 6px; }
+html[dir='rtl'] .toc-m summary::after { margin-right: 0; margin-left: 4px; }
+html[dir='rtl'] .body ul, html[dir='rtl'] .body ol { padding-left: 0; padding-right: 1.3em; }
+html[dir='rtl'] .body blockquote { border-left-width: 1px; border-right: 4px solid var(--brand); border-radius: 14px 0 0 14px; }
+html[dir='rtl'] .nav a[aria-current]::before { left: auto; right: -6px; }
+html[dir='rtl'] .hi__answer::before { left: auto; right: 0; border-radius: 4px 0 0 4px; }
+
+html[dir='rtl'] .hero__blob--a { right: auto; left: -260px; }
+html[dir='rtl'] .hero__blob--b { left: auto; right: -260px; }
+html[dir='rtl'] .orbit--1::after { left: auto; right: 12%; }
+html[dir='rtl'] .float--a { right: auto; left: 2%; }
+html[dir='rtl'] .float--b { left: auto; right: 0; }
+html[dir='rtl'] .principles__n { right: auto; left: 24px; }
+
+/* Latin/numeric tokens stay left-to-right inside Hebrew text */
+html[dir='rtl'] code, html[dir='rtl'] .mono, html[dir='rtl'] .cd svg { direction: ltr; unicode-bidi: isolate; }

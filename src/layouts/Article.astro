@@ -7,6 +7,8 @@ import FAQBlock from '../components/FAQBlock.astro';
 import SourceCitation from '../components/SourceCitation.astro';
 import RelatedArticles from '../components/RelatedArticles.astro';
 import DisclaimerBanner from '../components/DisclaimerBanner.astro';
+import PageImage from '../components/PageImage.astro';
+import { pageImages } from '../data/page-images';
 import { localePath, useTranslations } from '../i18n/utils';
 import type { Lang } from '../i18n/ui';
 
@@ -55,6 +57,7 @@ const children = (data.kind === 'hub' || data.kind === 'pillar')
       .sort((a, b) => a.slug.localeCompare(b.slug))
   : [];
 
+const heroImage = pageImages[path.replace(/^\/|\/$/g, '')];
 const page = {
   '@context': 'https://schema.org',
   '@type': data.medical ? ['MedicalWebPage', 'Article'] : data.kind === 'article' ? 'BlogPosting' : 'Article',
@@ -64,6 +67,7 @@ const page = {
   url,
   mainEntityOfPage: url,
   dateModified: data.updated.toISOString(),
+  ...(heroImage ? { image: site + `/images/original/${heroImage.file}.${heroImage.ext}` } : {}),
   author: { '@type': 'Organization', name: '4-20' },
   publisher: { '@type': 'Organization', name: '4-20', url: site },
   ...(data.sources.length ? { citation: data.sources.map((s) => s.url) } : {}),
@@ -86,7 +90,7 @@ if (data.howTo?.length) jsonLd.push({
   step: data.howTo.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text })),
 });
 ---
-<Base lang={lang} path={path} title={data.title} description={data.description} jsonLd={jsonLd} langs={langs} ogType="article" pageHasDisclaimer={data.medical}>
+<Base lang={lang} path={path} title={data.title} description={data.description} jsonLd={jsonLd} langs={langs} ogType="article" ogImage={heroImage ? `/images/original/${heroImage.file}.${heroImage.ext}` : undefined} pageHasDisclaimer={data.medical}>
   <div class="art-bg" aria-hidden="true"></div>
   <article class="container art">
     <div class="shell" class:list={{ 'has-toc': headings.length > 2 }}>
@@ -102,6 +106,7 @@ if (data.howTo?.length) jsonLd.push({
               <ol>{headings.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
             </details>
           )}
+          {heroImage && <PageImage image={heroImage} lang={lang} priority />}
           <div class="prose body"><slot /></div>
           <FAQBlock lang={lang} items={data.faq} />
           <SourceCitation lang={lang} items={data.sources} />

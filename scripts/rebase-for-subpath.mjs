@@ -2,7 +2,7 @@
 //
 // Rewrites root-absolute URLs in dist/ so the site works when served from a sub-path,
 // e.g. GitHub Pages project sites (https://<user>.github.io/<repo>/). The production
-// build for 4-20.com.ua does NOT run this; source and content keep plain "/ru/..." links.
+// build for 4-20.in.th does NOT run this; source and content keep plain "/ru/..." links.
 //
 // Also marks every page noindex: the sub-path copy is a preview mirror, and canonical
 // URLs keep pointing at the production domain.
