@@ -122,3 +122,60 @@ sources:
 - Любые утверждения о лечебных свойствах требуют осторожности: см. страницу о [медицинском применении](/ru/medical/).
 
 Если интересует практическая сторона, дальше стоит читать о [каннабиноидах](/ru/cannabinoids/) и [терпенах](/ru/terpenes/), а ответы на частые вопросы собраны в разделе [FAQ](/ru/faq/). Материалы сайта носят образовательный характер, не поощряют употребление и не заменяют консультацию врача или юриста.
+
+## YouTube Kanal 4 20 Time
+
+**Channel**: @Time-if1wo (ID: UCmpy1wBirDVp6d4UF3F48xA)
+- **Subscribers**: 4,860
+- **Videos**: 9 (7 in playlist + 2 others)
+- **External link**: 4-20.com.ua
+
+### Видео из канала (7 видео в плейлисте):
+
+1. **"Марихуана Конопля Документальный фильм №1 в мире! 4-20.com.ua"** (9SpMtoe72DY)
+   - Продолжительность: 1:44:14 | Просмотры: 47,000
+
+2. **"Марихуана Документальный фильм National Geographic 4-20.com.ua"** (EgE_1XbJf5o)
+   - Продолжительность: 48:35 | Просмотры: 38,000
+
+3. **"Мариjuana и легалайз фильм Супер трава"** (0iGjl3Knqx0)
+   - Продолжительность: 46:39 | Просмотры: 1,700
+
+4. **"Выращивание марихуаны. Советы от Бога."** (YzF6LhKJMr8)
+   - Продолжительность: 1:40:06 | Просмотры: 221,000
+
+5. **"Лекарство от всех болезней - Конопля"** (NfH8zwz3Lio)
+   - Продолжительность: 47:17 | Просмотры: 43,000
+
+6. **"Борьба за совершенное растение марихуана. Почему запретный плод так сладок."** (AOQdqBwp1EM)
+   - Продолжительность: 48:49 | Просмотры: 42,000
+
+7. **"4-20.com.ua"** (BYqCl4-AOYQ)
+   - Продолжительность: 9:13 | Просмотры: 11,000
+
+### Интеграция в 4-20.in.th:
+
+**План интеграции:**
+
+**Option A: Add to About Page**
+- Add YouTube video grid section below about text
+- Use Astro component with lazy-loaded iframes
+- Respect 18+ age gate
+
+**Option B: New Dedicated Page**
+- Create `/ru/youtube/` page
+- Grid of all videos with thumbnails
+- Descriptions in Russian
+
+**Option C: Sidebar Widget**
+- Add small YouTube preview in footer or sidebar
+- Only on desktop view (2560×1080+)
+
+**Recommended**: Option A - integrate into existing about page with proper age gate and lazy loading.
+
+### технические требования:
+- Важно: YouTube iframe должны загружаться с `allow="encrypted-media"`
+- Для мобильных viewport (≤768): миниатюры безplayback (только превью)
+- Для десктопа (1440+): полный плеер с воспроизведением
+- Age gate: проверка 18+ перед доступом к контенту
+- SEO: добавление structured data VideoObject для каждого видео
